@@ -105,6 +105,8 @@ flagged_ids <- ai_checks %>%
   pull(subject_id)
 
 flagged_ids
+
+length(flagged_ids)
 ```
 
 ## Check 3: time to finish the study
