@@ -1,0 +1,1825 @@
+========== 08cpn2dy6v (kept) ==========
+
+Example coursework:
+ I typically ask Chat GPT or Gemini to develop practice tests based on my notes or other practice questions provided by my professor. For example, for my Psych class I'll input my notes and ask "can you develop a 30 question practice exam of application based, difficult questions based on these notes." 
+
+Disasters:
+ I have not personally experienced any AI disasters thus far. 
+
+Elaborate:
+ I do think that AI for study purposes and simplification of information is very beneficial to the average student. 
+
+========== 0csu52geg6 (kept) ==========
+
+Example coursework:
+ I have asked ai to make study content based off my notes from lectures. 
+
+Disasters:
+ N/A 
+
+Elaborate:
+ N/A 
+
+========== 0wyr89vyx1 (kept) ==========
+
+Example coursework:
+ i use ai to help me make study guides, practice problems, etc 
+
+Disasters:
+ no 
+
+Elaborate:
+ no 
+
+========== 0yq67xtv4d (EXCLUDED) ==========
+attention ok: FALSE | AI flagged: FALSE | time ok: TRUE 
+
+Example coursework:
+ I like to study using CLaude by inputing materials and asking it to create quizes and ofcusing on materials i had missed questions on
+ 
+
+Disasters:
+ No
+ 
+
+Elaborate:
+ no
+ 
+
+========== 1398bhpk9e (kept) ==========
+
+Example coursework:
+ When I have an assigned reading that I do not understand, sometimes I will ask AI to explain it to me in a clearer way. 
+
+Disasters:
+ My professor mentioned how she got someone deported for using AI for their class. 
+
+Elaborate:
+ I find AI to be very scary and threatening to education. 
+
+========== 15bnrg704x (kept) ==========
+
+Example coursework:
+ Feels like cheat. 
+
+Disasters:
+ N/A 
+
+Elaborate:
+ no 
+
+========== 17szmocrjs (kept) ==========
+
+Example coursework:
+ summarizing slides, making flashcards, and practice questions for studying 
+
+Disasters:
+ AI making up quotes or information that doesnt exist 
+
+Elaborate:
+ no 
+
+========== 183c8w8qnd (kept) ==========
+
+Example coursework:
+ I don't use AI for coursework because it violates my identity as a literature student. To use AI there, most likely generative ones, goes against my beliefs. I also abstain from using AI tools in my STEM classes, though my workplace is currently using TritonGPT to synthesize information for our user study research. 
+
+Disasters:
+ I've heard of this one cogsci-design professor who's absolutely ridden on using AI and promotes the use of generational AI content for his assignments and all his rubrics are created with AI alongside the assignment instructions and they're vague and confusing. 
+
+Elaborate:
+ No 
+
+========== 1h923g6x15 (kept) ==========
+
+Example coursework:
+ Use google gemini to explain concept to me / walk me through problem type (usually math) 
+
+Disasters:
+ Not really 
+
+Elaborate:
+ n/a 
+
+========== 230w2qhx7w (kept) ==========
+
+Example coursework:
+ coursework and or drafted work where i need to revise
+ 
+
+Disasters:
+ Identical perspective is very common so theres not nuch to a discussion sometimes 
+
+Elaborate:
+ na 
+
+========== 2d1gbb6e9u (kept) ==========
+
+Example coursework:
+ I used Claude to help me with generating practise questions for my biology quiz
+ 
+
+Disasters:
+ I haven't yet
+ 
+
+Elaborate:
+ No 
+
+========== 2qchd7tjyp (kept) ==========
+
+Example coursework:
+ I primarily use AI to help me study. Whenever I am working on a question that I don't understand, I upload it and ask the platform to explain it to me in simple steps that I follow along with. Then I also it to generate similar practice problems that I can do to build confidence with that concept. I also use it for feedback for any assignments. If I'm writing an essay or making a 2D poster I will upload it and ask the AI for feedback on things I could improve or things that may not be as clear. I also use it to send professional emails because I want to make sure I have a strong tone when sending out business emails. 
+
+Disasters:
+ One of my professors had generated AI images to go alone with her lecture notes to help students better understand what she was referring to. However, many students were left more confused from the image and didn't like that it had been taken from AI. 
+
+Elaborate:
+ I think AI becoming a part of our education is inevitable, but the way educators are handling the issue isn't right. Teachers are still simply reprimanding students for AI use with a disciplinary notice. I think the right way to combat AI and adjust our curricula to it, it to inform students of the right and wrong way to use it so they can be clear of the guidelines and ultimately get the best from such a broad tool. As of right now AI is tipping more to the negative side because people don't know how to properly use it and are just getting short cuts. 
+
+========== 2vg8s79u8f (kept) ==========
+
+Example coursework:
+ I use it to help summarize any lecture notes, help me create study guides and practice exams. 
+
+Disasters:
+ As of now, I have not heard any AI disasters in my courses, but I will not be surprised if I hear some any in my future courses. 
+
+Elaborate:
+ N/A 
+
+========== 35jllkx5xn (kept) ==========
+
+Example coursework:
+ I have asked AI to make me study practice sets for my upcoming midterm. It would make me multiple choice questions, and have answers in the very bottom for me to check my work with. 
+
+Disasters:
+ I have not heard about any AI disasters in my courses at UCSD so far. 
+
+Elaborate:
+ N/A 
+
+========== 3owga4ojgr (kept) ==========
+
+Example coursework:
+ i personally like to input my notes taken from lectures and enter it into chatgbt to curate an exam like questionnaire testing my notes and topics similar to the note's topics. 
+
+Disasters:
+ i havent. heard anything from first hand experience but rather students over social media 
+
+Elaborate:
+ i think that some AI detectors that professors use also mark AI being used when it is referencing or citing a source. i have also seen some professor's assignments or lectures deemed as AI in checkers 
+
+========== 3rka87vvre (kept) ==========
+
+Example coursework:
+ Just generating practice questions before exams 
+
+Disasters:
+ N/A 
+
+Elaborate:
+ n/a 
+
+========== 3szb5ro7oa (kept) ==========
+
+Example coursework:
+ It's time efficient 
+
+Disasters:
+ TSS... 
+
+Elaborate:
+ no 
+
+========== 4p50vg29wn (kept) ==========
+
+Example coursework:
+ Usually clerical work such as emails 
+
+Disasters:
+ I know of someone who used it to generate work when it wasnt allowed and got punished. 
+
+Elaborate:
+ . 
+
+========== 4s85olgxap (kept) ==========
+
+Example coursework:
+ I often use AI to quiz me when studying a variety of subjects, such as chemistry. Gemini has a feature where it can make a quick multiple choice quiz for you and then tell you your weaknesses and strengths after it's done, so I often use those quizzes to diagnose what I need to study more. 
+
+Disasters:
+ I have not experienced any AI disasters in my courses. 
+
+Elaborate:
+ I think AI can be beneficial in certain ways as long as instructors are facilitating the use of it so students are guided into using AI in a responsible manner. 
+
+========== 4ud43sfm8u (EXCLUDED) ==========
+attention ok: FALSE | AI flagged: FALSE | time ok: TRUE 
+
+Example coursework:
+ I use AI to summarize or gather notes in a specific format that links better with my brain. I have it create memory patterns, I make flash cards, I make multiple choice practice tests. 
+
+Disasters:
+ Hi, there was a question that said pick strongly disagree if you're paying attention, but I believe I hit the other end on accident... I am paying attention. I have seen people get kicked out of a course for academic dishonesty. One of my professors had us USE AI to write a fantasy story about ourselves. Other professors use AI to make sheets then students use AI to complete them. An infinite loop of generative AI performance it seems. 
+
+Elaborate:
+ Again I was paying attention it was a mis-click, I'm moving quick. I believe AI is helpful when it is not abused. It helps immensely for time saving purposes. It also allows for self reflection and knowledge. 
+
+========== 54rmgzzr7l (kept) ==========
+
+Example coursework:
+ I was working on a research report and was not sure how to format it, present the data I had, etc. so I asked AI how to do this. 
+
+Disasters:
+ I have heard of people who use TritonGPT saying it is unhelpful and does not give reliable information. 
+
+Elaborate:
+ n/a 
+
+========== 59snc4952t (kept) ==========
+
+Example coursework:
+ Typically, I use Claude to study for exams. So I will feed it all of the lecture slides and my notes and ask it to generate a study guide based on the information attached. Once it provides a study guide and I go over it, I ask it to generate practice exam questions that cover every concept. 
+
+Disasters:
+ Personally I haven't. The closest I could think of was a group project for my writing course where one of the groups (most likely) use AI to generate an entire presentation about a dystopian story about overdependence on AI, but this didn't result in any "disaster" as far as I know. 
+
+Elaborate:
+ No 
+
+========== 5czaeuchx9 (kept) ==========
+
+Example coursework:
+ There's been a couple times where I used many of the tools given on the last page in combination with each other. I proposed an idea/mechanism for something involving the research I was doing for my lab that I didn't know was valid and then workshopped it with Claude. Most of the time though I use it to explain concepts better to me and have it create practice questions/quizzes for me. If I have further questions I use it to ask specifically on the topic I'm confused about. 
+
+Disasters:
+ When I was reading applications to get into an honors club I lead, I could tell which responses were AI-generated because they were all formatted the exact same and also were very general/sounded the same. 
+
+Elaborate:
+ I feel mixed about AI in education because I truly do think it can be used to enhance learning (i.e. having it explain concepts you don't understand whenever you need it, makes learning more accessible in some regards, etc.), but I also do think it can reduce the need for critical thinking because people take shortcuts and use it to do their critical-thinking work for them when they don't feel like putting in the effort (but the effort is what makes someone a better learner and more intelligent over time). 
+
+========== 5j4183rwtf (kept) ==========
+
+Example coursework:
+ usually AI is used to clarify question and explains the answers to question especially for conceptual understanding and helping understand mutiple choice questions 
+
+Disasters:
+ N/A 
+
+Elaborate:
+ I think it requires collaboration from all parties and student and teacher voices need to be heard to bridge the perspective regarding AI usage 
+
+========== 5lamzzxnhl (kept) ==========
+
+Example coursework:
+ For practice problems for studying an exam, I would upload the lecture slides and ask AI to generate practice problems for me to test my understanding. 
+
+Disasters:
+ No I have not 
+
+Elaborate:
+ N/A 
+
+========== 5nyl2qy78m (kept) ==========
+
+Example coursework:
+ Mostly just summarizing lecture slides and textbook pdf pages to be more digestable and easy to understand; use claude typically for this. I asked it to create a study plan and give practice questions. For example, for chemistry work I go to lectures then review the content with AI. 
+
+Disasters:
+ Not particularly. I've only ever used AI for problem help and generation. 
+
+Elaborate:
+ People don't use AI properly. AI should facilitate thinking, not replace it. If you just get AI to give you a step by step pathway to the answers without you putting in any of your own effort to solve the problem, then you are using it wrong. 
+
+========== 5pvs0211z4 (EXCLUDED) ==========
+attention ok: TRUE | AI flagged: FALSE | time ok: FALSE 
+
+Example coursework:
+ I was writing a formal email to a potential job recruiter and needed help structuring the email to make it more professional. I asked it to edit my drafted email to make it more professional but also still make it sound human. 
+
+Disasters:
+ I have not, but just basic things like cheating and going against academic integrity. 
+
+Elaborate:
+ No. 
+
+========== 64g7yqs8zf (EXCLUDED) ==========
+attention ok: TRUE | AI flagged: FALSE | time ok: FALSE 
+
+Example coursework:
+ I generally use AI tools in my coursework to create outlines and to provide clarification on an assignment's prompt and requirements. 
+
+Disasters:
+ N/A 
+
+Elaborate:
+ N/A 
+
+========== 6hptoq2rhx (kept) ==========
+
+Example coursework:
+ I have Chat GPT make practice tests based on slides of my psychology classes. I input my notes from the class and slides and then ask it to make me a multiple choice test on hard mode. It generated that and I do this until I feel confident in my ability to take the test. 
+
+Disasters:
+ I have not 
+
+Elaborate:
+ Nope 
+
+========== 6rjn700jku (kept) ==========
+
+Example coursework:
+ One assignment required consulting with an AI chat box to gather information about how a certain age group acts for a development psychology course. I just asked to receive information regarding statistics and general facts for the essay assignment. 
+
+Disasters:
+ No, I have not heard of any AI disasters. 
+
+Elaborate:
+ No. 
+
+========== 6vcmq0xx7k (kept) ==========
+
+Example coursework:
+ ChatGPT, I only use it to help me study and to summarize articles. I copy/paste questions from study guides to double check what I already know, or paste the link of an article to understand a summary 
+
+Disasters:
+ I think the use of AI to detect AI in any assignments, and how that detection AI website could be wrong and incorrectly (and unfairly) accuse honest students of AI work. It's not an issue if teachers use it as a guide to double check a student's assignment, but its result should definitely not be taken at face value 
+
+Elaborate:
+ I do think the way I use it (summaries and study guides) are acceptable ways in using it in education since they are being used as learning tools in this way. I don't use it on work that I actually turn in 
+
+========== 6xe31y619q (kept) ==========
+
+Example coursework:
+ I don't use AI for coursework; however, I have used Grammarly a few times to revise or possibly improve my writing. 
+
+Disasters:
+ I have not experienced or heard about any AI related disasters in my courses. 
+
+Elaborate:
+ no 
+
+========== 787vx1oqby (kept) ==========
+
+Example coursework:
+ The most often I use AI is when doing my math homework. I would try to solve the question myself first, then if I were to get it incorrect I double check, then consult AI if I am unable to solve it. I also use it to generate problems of content that hasn't been on practice quizzes, but has a high chance of being on the test. 
+
+Disasters:
+ NA 
+
+Elaborate:
+ It has it's pros and cons, and as much as I feel like it is affecting jobs, work, etc, it's going to be very difficult to get rid of it today. 
+
+========== 78le4qs6zx (kept) ==========
+
+Example coursework:
+ I use AI tools to help draft study guides to help me study for quizzes/exams. I just upload my notes and if my professor provides a study guide, I might add that as well. I ask it to create a study guide based off what I uploaded. Sometimes, after I do this I'll have the tool quiz me or give me possible questions from the study guide. 
+
+Disasters:
+ I haven't experienced or heard about any AI disasters in my courses while at UCSD. 
+
+Elaborate:
+ N/A
+ 
+
+========== 7ghj0dvzow (kept) ==========
+
+Example coursework:
+ When studying for midterms in classes like Genetics, Chemistry, Human Anatomy and Physiology, I use AI tools like Turbo AI to generate study guides, rephrase complex readings, and generate practice problems to help me study and comprehend ideas. 
+
+Disasters:
+ I have heard of tests professors/TAs would do on their students to tests if they were using AI on assignments when it was strictly forbidden by purposefully changing the wording or probing to get a specific answer that would only noticeably be gotten from an AI tool. The professor would give a 0 to those he believed were using AI and encouraged them not to do it again. 
+
+Elaborate:
+ No! 
+
+========== 8131s5frvb (EXCLUDED) ==========
+attention ok: FALSE | AI flagged: FALSE | time ok: TRUE 
+
+Example coursework:
+ I’ve never used AI
+ 
+
+Disasters:
+ Not really. 
+
+Elaborate:
+ Nope. 
+
+========== 86uw7z8ldd (kept) ==========
+
+Example coursework:
+ Generally use Claude to quiz on topics. 
+
+Disasters:
+ Nope! 
+
+Elaborate:
+ N/A 
+
+========== 8791jp782l (EXCLUDED) ==========
+attention ok: FALSE | AI flagged: FALSE | time ok: FALSE 
+
+Example coursework:
+ . 
+
+Disasters:
+ no 
+
+Elaborate:
+ no 
+
+========== 89eq62kp2e (kept) ==========
+
+Example coursework:
+ If I ever use AI on my coursework, it is only used as a helping tool for studying. I usually ask Chat gpt to make me practice problems or explain problems to me when studying for my classes. 
+
+Disasters:
+ No I havent 
+
+Elaborate:
+ No 
+
+========== 8b7sx7dens (kept) ==========
+
+Example coursework:
+ I recently had a midterm where I used Claude to compile a set of flashcards that I imported into Quizlet. I also used the Quizlet AI to make a podcast from that set of flashcards. 
+
+Disasters:
+ Yes, our instructor begged us to stop using AI for discussion posts/assignments because they all were the same. 
+
+Elaborate:
+ Nope! 
+
+========== 8d7ml7o5e9 (kept) ==========
+
+Example coursework:
+ I usually do not use AI tools in my coursework.
+ 
+
+Disasters:
+ No 
+
+Elaborate:
+ No 
+
+========== 8fnpnyrn6r (kept) ==========
+
+Example coursework:
+ Claude has been very helpful with coding. I have done a few projects that have involved coding and it speeds up the process and catches errors that could change a lot. With any AI you want to really read what it puts out. 
+
+Disasters:
+ Yes I had one professor who made their exams with AI causing them to be written very weird and majority of the class had a hard time understanding. 
+
+Elaborate:
+ AI is a very mixed topic. I have some professors very for it and some against, it is hard to know what to do. I have a learning disability and it really helps with spelling and organizing but I also feel a sense of guilt using it. I am worried about younger kids exposure to it. 
+
+========== 8kz5799elh (kept) ==========
+
+Example coursework:
+ Normally, if I am interested in a grade average for my schoolwork, I will use ChatGPT to get a rough idea on the minimum score I need to obtain for a final exam. However, besides this, I rarely/never use it for any of other coursework that could be substituted for my writing, simply because I don't see a point in the AI doing it for me when I should be able to do it myself. 
+
+Disasters:
+ I personally do not know anyone who has experienced an AI Academic Integrity warning and/or situation at UCSD. However, I recall back in high school during my senior year, about a student who supposedly utilized AI to brainstorm ideas and/or come up with a thesis only, but she wrote the entire essay based off this statement from AI. As such, it was a big thing because the teacher eventually ran it through an AI detector, and it read her essay as containing AI use, but I had no way of knowing if this was 100% true or not. 
+
+Elaborate:
+ I think for AI prompts and summaries, there is a certain threshold on what constitutes something as AI, simply because it allows us to understand certain summaries with the least amount of thinking skills as possible, so it might be worth mentioning how simple AI answers might be. 
+
+========== 8l4uar0f25 (kept) ==========
+
+Example coursework:
+ I use AI to help me debug my code a lot. also for studying for exams and finding relevant sources online for projects. to debug my code I typically ask chatgpt. I prompt them with the error code and ask them whats wrong without telling me how to fix it. then I troubleshoot the code and will either run it again or paste it back into chatgpt and ask them if its correct. 
+
+Disasters:
+ using AI to summarize readings for class, and it leaves out entire topics 
+
+Elaborate:
+ I think AI is inevitable and a part of our future, and we should learn how to use it and make it aid humanity. I am concerned about creativity and arts, deepfakes, and the job market in the future, and honestly the potential of not being able to differentiate between AI and humans and AI taking over. At this point and as a student, I find AI very helpful in helping me study and learn concepts on my own timeline in my own specific learning style. I think AI acts as a tool because I use it as such, but I can see how it eliminates thinking for other students if they use it to simply generate ideas. In many cases, as I indicated in my previous responses, I think AI usage is okay when it is used for editing and understanding, but not in cases where its generating ideas. 
+
+========== 8n06maco84 (EXCLUDED) ==========
+attention ok: TRUE | AI flagged: TRUE | time ok: FALSE 
+
+Example coursework:
+ One example of how I use AI for coursework is when I am studying for exams or completing homework. I use ChatGPT to help me understand difficult topics and explain them in simpler words. For example, when I was studying for my psychology exam, I uploaded my lecture notes and asked ChatGPT to create a study guide with explanations and examples. I used the responses to review important concepts and better understand the material. I also use AI to check my work and explain why certain answers are correct or incorrect. I find it helpful because it allows me to learn at my own pace and ask follow-up questions when I am confused. Sometimes I even use random words like periwinkle in practice examples to help me remember concepts. 
+
+Disasters:
+ I haven't personally experienced a major AI disaster in my classes at UCSD, but I have noticed that AI can sometimes give incorrect information or explanations that don't match what we learned in class. For example, when using ChatGPT to study for exams, I have noticed that some answers are different from what my professor explained in lecture. This can be confusing, especially if students rely on AI without checking their notes. I have also noticed that students who use AI for assignments can end up with very similar responses, which makes it harder for everyone to share their own opinions and ideas. 
+
+Elaborate:
+ n/a 
+
+========== 8ogp7rjoee (EXCLUDED) ==========
+attention ok: TRUE | AI flagged: TRUE | time ok: TRUE 
+
+Example coursework:
+ It was a midterm exam, I made a practice test 
+
+Disasters:
+ n/a 
+
+Elaborate:
+ n/a 
+
+========== 92ttgb6y0m (kept) ==========
+
+Example coursework:
+ If I were writing an essay, I would put it into AI and ask if it makes sense and flows nicely. I would also ask if it meets the requirements of the rubric. That is mostly all I use it for. But i don't take it word for word. I use it to bounce off ideas, 
+
+Disasters:
+ Nothing so far 
+
+Elaborate:
+ n/a
+ 
+
+========== 9bh0n91g3e (kept) ==========
+
+Example coursework:
+ Asked to go over a code chunk that was not working because I had trouble finding the issue. AI helped me figure out that I had placed an extra quotation mark. After fixing the mistake, my code worked. 
+
+Disasters:
+ No 
+
+Elaborate:
+ No 
+
+========== 9dlspksz32 (kept) ==========
+
+Example coursework:
+ If I have to read a long essay I will usually input that into AI and also try t get the most important information out. I will use this to make my assignment easier to understand and implement new ways to do it. 
+
+Disasters:
+ I have had a academic dishonesty assumption placed on me but i just had to rewrite the assignment 
+
+Elaborate:
+ no 
+
+========== 9etf98b6tl (kept) ==========
+
+Example coursework:
+ I generate practice questions with variety to grasp the wording of different phrasing but same concepts.
+ 
+
+Disasters:
+ No 
+
+Elaborate:
+ No
+ 
+
+========== 9ou4t7vgjd (kept) ==========
+
+Example coursework:
+ I use it to simplify long texts, proofread, and create email outlines
+ 
+
+Disasters:
+ Some classes use ai to compare your writing with ai to see the similarity and differences. 
+
+Elaborate:
+ no 
+
+========== 9uaxg1bw8t (kept) ==========
+
+Example coursework:
+ I've really only used ChatGPT and notebookLM to create/make certain academic language more digestible. 
+
+Disasters:
+ No 
+
+Elaborate:
+ No 
+
+========== 9vxbmbqhxx (kept) ==========
+
+Example coursework:
+ This quarter (my first quarter at UCSD as a transfer student) was the first time I ever used AI to help with my coursework. It was suggested by my math professor and she gave us guidelines on how to use it. If I am having trouble knowing where to start on a problem (sometimes a complex word problem where I'm not sure what equation to use, sometimes a complex rational equation where I don't know which step should come first depending on if we're simplifying, adding, subtracting, etc.) and cannot figure it out using our textbook or notes, she has permitted us to put the problem into a generative AI domain and ask it to help us with the first step to the problem. Another way I use it (suggested by same math professor) is to ask it to give me a bunch of practice questions of a section I am struggling on. So for example, yesterday while studying for our midterm on Friday, I asked it to give me 10 practice questions on finding the leading terms of quadratic expressions. I did these problems, gave my answers, and then it (Gemini) corrected my mistakes and guided me to through the corrections. I don't use it with any other subject, especially not my major/intended career subjects, because I feel that it offloads my thinking and I actually like my brain and would like to keep it that way. 
+
+Disasters:
+ Yes. On Reddit earlier today I was looking up stuff related to the Learjet crash in Florida and when I opened the app, since I follow UCSD, the first suggested post was someone talking about how one of their bio profs were using AI to generate the lecture slides and then trying to make it make sense in real time while teaching. As if he hadn't seen the material. Students in the comments seemed to know who this prof was even if he had taught different courses and said that he generally was a really nice person and prof and that he was really knowledgable about the subject, but wasn't able to put it together enough to make slides independent from AI. They said that he would give great breakdowns of the material in his office hours but in class it seemed like there was too much material on the slide but it didn't actually mean anything, and that he wouldn't be able to answer for errors on the lecture slides. The comments suggested that they go to a school journal/newspaper or go straight to the department for a complaint, and some told them to ask the prof or TA directly. Personally, I'm not sure how I would handle that situation but seems like that's a tough one. Now I don't know if the prof is an associate professor or a full professor with a PhD/MD as they didn't mention his name and I didn't bother looking through all of the bio profs, but if he is a full prof with a research or medical degree, he should be able to at least put something together if he is going to teach at this school. People are paying a lot of money to get a degree here that means something to the world, and then are being met with potentially AI-generated stuff in the classrooms, and I 100% understand their frustration because I would hate that too. 
+
+Elaborate:
+ In some areas like computer science, the degree is basically becoming an AI assistant degree, from what I hear from my CS friends. So many people are turning away from CS because of that and I feel like at some point there will either be a serious lack of oversight of these AI bots and companies because no one really understands how it's all working. If we don't know how something works, how are we supposed to have it under control? Government oversight is another really big concern of mine. National security (recent example Jensen Huang at Nvidia and concerns about intelligence and spying), personal data collection malpractice, data centers, global warming, animal displacement, community interference, etc.. And it's all just being shoved into our faces. The FAA grounded all domestic flights last week for the first time since 9/11, probably because of a failed AI integration at the hands of the US government, and that should be highly disconcerting to anyone who hears about it. On the other hand, there are some really great implementations of genAI in the real world. Disability assistance, and medical assistance, especially with diagnostics, are two that come to mind. But again, there needs to be some sort of centralized or formal control over these very powerful tools. As with everything powerful, it can go either way and end up in the wrong hands, and there are tradeoffs. 
+
+========== a7kfzwtqp0 (kept) ==========
+
+Example coursework:
+ typically i only use it to make study guides, like i put lecture slides in and say make me a study guide. 
+
+Disasters:
+ Yes my class first ever quarter in 2025 psych100, a bunch of kids used ai on the test and we switched to inpaper and after that all my classes tests were on paper 
+
+Elaborate:
+ i use it for my job sometimes to make little worksheets for my first graders 
+
+========== b69f0v7coc (kept) ==========
+
+Example coursework:
+ Summarize my notes/class lecture slides, create practice quizzes/questions, clarify my ideas 
+
+Disasters:
+ No, I haven't experienced anything like this. 
+
+Elaborate:
+ I think AI can be useful if it comes to organizing heavy lecture notes or providing other means of studying, but should not be used to generate assignment answers or essays. 
+
+========== be8d2dlhp2 (kept) ==========
+
+Example coursework:
+ One specific example of using AI for my course work is when I'm studying for an exam I will send in the study guide, practice question, and any other study material provided and ask it to make practice questions for me. I will then have it draft up a few potential exams so I can take the full practice exam. 
+
+Disasters:
+ I heard about a student this quarter that was caught using generative AI during their in person midterm and was not originally caught but students next to them noticed and turned them in after the exam was submitted. 
+
+Elaborate:
+ Nope! 
+
+========== bgjardgq01 (kept) ==========
+
+Example coursework:
+ I try not to use AI anymore, because I have a much better idea of the dangers of it and I know it makes mistakes frequently. For my CSS 1 class, I used ChatGPT often to try and debug my code when I could not figure out what was wrong. I usually had to go back and forth with it many times, because it did not magically fix what was wrong. I usually had to correct ChatGPT a few times, and after a few responses I would figure it out. I also generated images with Copilot and ChatGPT for my writing class, where we had to design a website around the world that we had written about. 
+
+Disasters:
+ The only thing I have heard about is students doing way too well on my BILD 1 midterm. The average was over 90, so the instructor was pretty sure students had been using AI to answer the questions. She had to put a time limit on the exams going forward to try to prevent this use of AI. 
+
+Elaborate:
+ N/A
+ 
+
+========== btb12ak9kq (kept) ==========
+
+Example coursework:
+ i use chat gpt to make study guides using my notes. I also have it make me quizzes with that same material 
+
+Disasters:
+ a clinical psych prof had to revert all exams from online to in person because so many people were though t be cheating. this was in my 1st quarter at ucsd 
+
+Elaborate:
+ NA 
+
+========== c4lae1emz4 (kept) ==========
+
+Example coursework:
+ I used google AI today to help explain a part of a biology question about alleles for my discussion assignment. 
+
+Disasters:
+ No 
+
+Elaborate:
+ No
+ 
+
+========== cdqxjnqche (kept) ==========
+
+Example coursework:
+ When drafting a blurb to include in my infographic, I used AI to simplify the text in an academic way, using that prompt to enhance my text in a concise way. 
+
+Disasters:
+ N/A 
+
+Elaborate:
+ N/A 
+
+========== cnhg30sx5o (kept) ==========
+
+Example coursework:
+ If I really really don't understand something and I can't see my TA or professor, I'll ask claude or something. 
+
+Disasters:
+ I have not 
+
+Elaborate:
+ I hate AI I wish all datacenters exploded right now 
+
+========== cu26aq3rxr (kept) ==========
+
+Example coursework:
+ I tend to use Notebook Lm because I like how I can upload all course materials into a source gallery and then I can ask it to pull all information on a specific topic/theme from all the documents, and it will clearly indicate where the info is drawn from of what I uploaded 
+
+Disasters:
+ not for my classes particularly but i have heard a lot of talk about how certain classes/instructors make their slides and exams with ai 
+
+Elaborate:
+ NA 
+
+========== cw03a091cm (kept) ==========
+
+Example coursework:
+ AI helps me with my school work, specifically with refining whatever I am working on 
+ 
+
+Disasters:
+ I cannot think of any 
+ 
+
+Elaborate:
+ How much AI was used for this questionnaire? 
+
+========== czu84xs9yj (kept) ==========
+
+Example coursework:
+ Coming up with research ideas for a paper, making study guides and flash cards for myself for an exam, making sure my communications to professors are professional and cordial 
+
+Disasters:
+ Not that I am aware of. 
+
+Elaborate:
+ The shame and guilt the revolves around the use of AI, I use it to help my productivity and know what to hone in on to study; yet I feel this since of guilt and dread that I am not actually learning and actively harming the environment 
+
+========== dbjuh2ff5n (kept) ==========
+
+Example coursework:
+ Sometimes if I have lecture slides I will put it into chat GPT and ask for a summary and to help explain it to be if I still don get the summary 
+
+Disasters:
+ No I haven't 
+
+Elaborate:
+ No 
+
+========== dtkfjkv9bm (kept) ==========
+
+Example coursework:
+ I have used both ChatGPT and Gemini to help create study guides for upcoming midterms. I had asked it to use the notes I've taken and to create me a study guide review based on what I've submitted. 
+
+Disasters:
+ N/A 
+
+Elaborate:
+ N/A 
+
+========== e8m10dklsn (kept) ==========
+
+Example coursework:
+ I try not to use AI ion my coursework, because I do not want them knowing too much about me. However, I do sometimes find it helps make study guides and flashcards so I can prepare for an exam. 
+
+Disasters:
+ No, I can't say I have ever experienced or heard about any disasters. 
+
+Elaborate:
+ If done correctly could help, but is a big risk. 
+
+========== ee33lwz64o (kept) ==========
+
+Example coursework:
+ When I took calculus I would have AI explain and show me how to answer homework questions I didn't understand. I then submitted those answers 
+
+Disasters:
+ For COGS 18 the midterms used to be online, but apparently because people were using AI on the midterms, he made them in person 
+
+Elaborate:
+ N/A 
+
+========== egs2z1omwt (kept) ==========
+
+Example coursework:
+ Over 2 years ago I used ChatGPT to help summarize lengthy material. Then I did not use any AI for 2 years as I do not support the increase of AI tools in most all regards- due to the direct consequences our planet faces as well as the studies already showing a connection to decreased cognitive abilities for everyday AI users. 
+Anyway- this semester I use ChatGPT only when I am stuck on a Python code and Google does not help. It has only been a handful of times and I feel horrible each time. 
+
+Disasters:
+ N/A 
+
+Elaborate:
+ For hundreds of years humans have learned in their own time, fashion, etc. I think it is a disgrace that AI is even in the conversation of education, as it actively diminishes learning capabilities and critical thinking skills under the guise of a 'tool'. Its a tool for cheating, period. 
+
+========== eqem7sdfm9 (kept) ==========
+
+Example coursework:
+ I was studying for one of my tests, so I asked ChatGPT to help me make practice exams/questions and clarify some concepts so I could understand them better. I used its response to practice difficult topics and have more repetition with similar problems. 
+
+Disasters:
+ No 
+
+Elaborate:
+ No 
+
+========== f22xdt7eqp (EXCLUDED) ==========
+attention ok: FALSE | AI flagged: FALSE | time ok: TRUE 
+
+Example coursework:
+ I use AI to summarize certain readings and I use it to create study material. These included flash cards and practice tests. I use GIZMO to study for my psychology class. 
+
+Disasters:
+ I have never heard of any 
+
+Elaborate:
+ I believe that AI should not be used to actually perform an assignment or substantially edit documents. It should be used for spell check and as a study tool(flash cards or summarization). Using AI to do assignment reduces the overall knowledge retained by the student and this can impact people in their future occupations. 
+
+========== fk2yktuheb (kept) ==========
+
+Example coursework:
+ I like using AI to summarize a large variety of content and give me the core ideas or fundamental concepts I need to know, it's just a faster google basically. Regardless of whether you use a search engine or Ai you've always needed to sift through misinformation. 
+
+Disasters:
+ no 
+
+Elaborate:
+ no 
+
+========== fuh517rue6 (kept) ==========
+
+Example coursework:
+ The way I typically use AI in my coursework involves me uploading all my notes as well as the lecture slides for that particular course, and asking for mock exams that follow the same format as the one I am practicing for. 
+
+Disasters:
+ The only disaster I experienced was when I first started using AI to help me generate ideas and find articles for a writing class, it turned out the sources it gave me were false and I nearly submitted a final paper using fake sources. 
+
+Elaborate:
+ Nothing 
+
+========== fxaqlvjhro (kept) ==========
+
+Example coursework:
+ I use chat and I use it in different ways. Sometimes I ask it to make me study guides for my midterms. Or sometimes I make it summarize things that are too long. Or I make it explain things in simpler way. 
+
+Disasters:
+ no 
+
+Elaborate:
+ no 
+
+========== g4fbxwllmx (kept) ==========
+
+Example coursework:
+ I often use AI for writing assignments if I am completely stuck. For example, I had to write a paper based on my mom and come up with an argument I could make about her life. I usually do a brain dump before writing assignments and then put it into chatgpt and ask it to help me organize my thoughts and organize how I can make them into one clear, organized argument. I use its suggestions and alter as I see fit to create an outline of what I wanted my paper to look like. 
+
+Disasters:
+ I have heard of some people creating AI generated photos of notes for assignments where the notes prove that you have done assigned reading/watching and just that it was extremely obvious because AI messes up photos that it creates. 
+
+Elaborate:
+ Overall, I feel that AI is generally beneficial when used sparingly and more for support than feeding students answers, but I am concerned about how it takes away from real in person learning, inhibits creativity, and also about its unethical creation/energy use. 
+
+========== gashnu1386 (kept) ==========
+
+Example coursework:
+ Overall, rarely use AI for coursework. Only instance I did was when I had a coding homework problem I was stumped on. I also used it back in high school to ask more specific questions about the AP Biology content I was learning at the time. 
+
+Disasters:
+ I heard about a theater professor using AI to generate creative work (costume mock-ups) rather than providing a hand-drawn example to students. She then asked the students to create their own (without AI). 
+
+Elaborate:
+ I think professors have less power than they think they do when they say stuff like "don't use AI" and "I can tell when you do". Ultimately, the power to use or not use AI is unfortunately in the hands of the students. I think there should be more education about the environmental and societal consequences of AI, so students can become more informed and hesitant to use AI for everything. 
+
+========== ggkapqmosj (kept) ==========
+
+Example coursework:
+ I have used ChatGPT, Claude, and Gemini to study. I usually submit a study guide that I made using lecture notes, and ask it to develop a practice multiple-choice test for me to study with. 
+
+Disasters:
+ No 
+
+Elaborate:
+ No 
+
+========== gqjlj5dhak (kept) ==========
+
+Example coursework:
+ For one of my classes, my professor requires the use of AI for our assignments (any AI, but I mostly used ChatGPT and Claude). My professor has us use it to analyze the design of interfaces and determine how to improve them. 
+
+Disasters:
+ One of my professors uses AI to generate his assignments and grade students' work. It is very frustrating as a student because when we receive feedback, it is AI generated and is not helpful. 
+
+Elaborate:
+ No 
+
+========== h4qjx8yx65 (kept) ==========
+
+Example coursework:
+ I typically use AI tools to provide summaries of readings or I input lecture slides to describe content that I didn't quite understand in lecture. I also use it to revise my essays. 
+
+Disasters:
+ I have not experienced or heard about an AI disaster in my courses at UCSD. 
+
+Elaborate:
+ N/A 
+
+========== hk87yktflu (kept) ==========
+
+Example coursework:
+ For my classes that allow open-AI use on quizzes (typically multiple choice), I use ChatGPT to double check my selected answers. I ask it to "double check my answer, and if it is incorrect, please explain it to me" and upload the question and my response. 
+
+For another one of my classes, which allows generative AI use for editing papers, I used ChatGPT to condense a draft of an essay to fit under the word count. I uploaded my outline and the draft, and asked it to cut it to x amount of words while still keeping the main points of the outline, specifically "without adding any new information, just paraphrasing or rearranging", and to make the writing as clear as possible. Then I edited the new draft again before submitting. 
+
+Disasters:
+ None 
+
+Elaborate:
+ While I did not experience any AI-related "disasters" at UCSD, I've seen many of my classmates complain about the pressure to use AI in online classes that are also graded on a curve. I don't think it's fair for curved classes to also have online exams because the assumption is that everyone else would be using AI.
+
+At my community college before I transferred to UCSD in 2025, AI usage was much more obviously rampant and problematic. I experienced many group projects where my classmates were extremely dependent on AI usage; misinformation and access to resources were less of an issue than just sheer academic competency. It seemed like many people were not actually developing basic skills like reading comprehension and instruction-following because they were so dependent on AI. I think this was likely more of a problem at community college because it seems like many students had come right out of high school unprepared academically for college and leaned on AI heavily to fill in those gaps, but never learned how to develop those skills. 
+
+I used to use AI generated writing (ChatGPT) as benchmarks for refining my own creative writing. For example, I would write from a prompt taken from a writers' website, then give ChatGPT the same prompt and ask it to make a response them same length as the one I wrote, then compare and contrast the style differences between both. I'm not 100% confident I am able to spot AI-generated writing now, but I'm somewhat confident I can see it in creative writing as a result of doing this exercise many times. Usually, when I look for AI-generated writing, I look for a clear voice that orders events smoothly, but the events are not always logical, and they have nonsensical points of focus. There are not that many grammar mistakes, and the figurative language is well-polished but often without clear intention other than to add some excitement to the scene. I think a similar thing applies to most AI-generated essays. They probably won't be particularly artful, and they usually won't illustrate a point especially well, but they will be suspiciously solid in grammar and readability, and they avoid inaccessible language whenever possible, which makes it feel like it has gone through many editing stages even though the structure of the essay itself is probably not that robust. 
+
+========== hkn75xx42p (kept) ==========
+
+Example coursework:
+ I have only ever used AI tools for my Physics class, and that primarily because the professor did not do practice examples and questions in class, and his lecture slides were tedious without explanation. Other than that, I never use AI tools because of its environmental and cognitive consequences. If I am able to teach myself the coursework through other means, I will absolutely do that. 
+
+Disasters:
+ To my knowledge, I am not aware of any AI disasters in my courses at UCSD. As in, I am unaware if AI has been used to create slides, study guides, or assignments. 
+
+Elaborate:
+ I did have a professor at CC who used AI to create study guides and practice problems, as well as openly encourage students to do similar practice prompts with AI tools; however, this was incredibly distasteful to me because the focus of the course was on biodiversity and, essentially by association, climates/environments. It was very hypocritical in my eyes, seeing as how we're learning about the development and adaption of species while also preaching the usage of an unnecessary tool that impedes on the development of those species. 
+
+========== hsrnqx1os9 (kept) ==========
+
+Example coursework:
+ I have never used AI for my coursework because my professors do not allow it. The only course that I am taking that allows the use of AI is my COGS 18 course. However, I don't use AI for that course at all. I think AI takes away from our ability to properly intake information and causes us to slowly lose our critical thinking skills. 
+
+Disasters:
+ I don't think I have ever experienced any AI disasters or heard of such things from my instructors. As for students having the same perspectives in discussion sections, I think this is somewhat common. However, not to a point where an individual's perspective is completely identical to another individual's perspective. 
+
+Elaborate:
+ n/a 
+
+========== hvc2sn1c0a (EXCLUDED) ==========
+attention ok: TRUE | AI flagged: TRUE | time ok: FALSE 
+
+Example coursework:
+ When studying for exams and the lecture slides I'm writing notes from lack information in helping me understand the lesson, I send the lecture slides to an LLM and ask it to explain concepts I'm not fully getting, for example: What do they mean by the log-odds being linear to the predictor variables in logistic regression? 
+
+Disasters:
+ In my courses, no "disasters," but there was one occurrence where a student noticed a mistake on an AI-generated image of a chemical bond, used as an example of one of my professors in her lecture about learning tools. 
+
+Elaborate:
+ Although AI has helped me gain a deeper understanding of complex materials in my current and previous courses, it has also made me feel less connected to my instructors and classmates because I use LLMs for much of the clarification I need about confusing concepts. I have a bit of grief about this, because I think AI has contributed to an even lonelier generation of students. Maybe AI worsened my depression in the past because of how AI has shaped society to be less connected, which prolonged my journey as a student (I'm 27 years old), even though I used it heavily for emotional help. 
+
+========== j1xv3cy8hv (kept) ==========
+
+Example coursework:
+ I usually use it to study for exams. 
+
+Disasters:
+ No 
+
+Elaborate:
+ No 
+
+========== j33fmzmxs1 (kept) ==========
+
+Example coursework:
+ I primarily use AI as a tool to help me study before tests. I will feed it lecture material, teacher provided outline/study guide, and have it help me study. This could either be through generated practice tests, generated SAQ examples, or back and forth flash-card like quizzing. I may also use it to help generate first drafts of writing assignments. When doing this, I find my own sources, take notes, and then draft an outline before uploading that to AI, so that I have a baseline to write off of into my own words. 
+
+Disasters:
+ I cannot think of any myself no. 
+
+Elaborate:
+ I think it can be a useful tool in moderation, with self-managed guard rails/limits on how a student can use it without becoming too dependent 
+
+========== j504hb5c1w (kept) ==========
+
+Example coursework:
+ Used AI in job related work to create graphs 
+
+Disasters:
+ none 
+
+Elaborate:
+ no 
+
+========== j85vcckcvh (kept) ==========
+
+Example coursework:
+ My most common use with any AI tool is for when I need to study for an upcoming exam. I find it very helpful to upload topics, notes, any resource and then have it either create summaries, help me understand certain parts and generate practice exams. 
+
+Disasters:
+ Sometimes quizzes have been made where none of the answers have been correct, turns out the question was generated using AI. 
+
+Elaborate:
+ No 
+
+========== j95yazyxpk (kept) ==========
+
+Example coursework:
+ Ive used AI when I am having trouble understanding a concept an I have it explain it to me in simpler terms. I also had a course which allowed us to use AI as long as we acknowledge that we used it. 
+
+Disasters:
+ No 
+
+Elaborate:
+ mo 
+
+========== jg0oxxt8sp (kept) ==========
+
+Example coursework:
+ I would most commonly use gemini AI to scan a photo of a math equation and ask it to generate more problems like this
+ 
+
+Disasters:
+ People using AI to match make students on campus. Many of the matches were very stereotypical and potentially harmful to people in protected groups. 
+
+Elaborate:
+ none 
+
+========== jkea6fxfhb (kept) ==========
+
+Example coursework:
+ My main uses of AI include practice tests, Cheat sheet assistance, finding synonym/antonyms, and explaining something that we learned in class in a more digestible way 
+
+Disasters:
+ I've heard from a few TAs and profs that when someone is caught using AI, I usually don't get more details than that, but it seems AI essays in my humanity courses are extremely common. 
+
+Elaborate:
+ No. 
+
+========== jmvd7b6dc8 (kept) ==========
+
+Example coursework:
+ I have not ever used AI for coursework because I believe that the point of education is to learn things that everyone in your field already knows, and using a cheating machine to "bounce ideas off of" ruins that object. No one needs a college student to write another paper or learn calculus. It is for the benefit of the student. 
+
+Disasters:
+ I have heard of severe cheating, but that's all. 
+
+Elaborate:
+ I think AI has no place in education. 
+
+========== k4dmc12ukp (kept) ==========
+
+Example coursework:
+ In the past, all of this happened in high school, I would sometimes use AI to generate study materials such as during geometry I would use it to generate practice questions or to explain the problems I continuously got wrong to help me understand. 
+
+Disasters:
+ I have not experienced any of this in any of my courses. 
+
+Elaborate:
+ I don't believe AI should be used by anyone in education. Students use the chat bots to finish their assignments and teachers use chat bots to grade the assignments, no one is learning anything the computer is doing both sides of the work and why not cut out the middle man and make humans obsolete entirely. A bit of an exaggeration, but AI in schools causes more harm than good and both students and instructors suffer because of it. 
+
+========== k4z0f2tv80 (kept) ==========
+
+Example coursework:
+ I use AI to create study guides or practice problems if I am not given one in the course. I will send my notes from the class, as well as in-class examples, or lecture slides into the program. I ask AI to design an efficient study guide that covers all the topics at hand. I then ask for written and multiple choice problems based on those concepts to practice. 
+
+Disasters:
+ I have not had this experience. 
+
+Elaborate:
+ No! 
+
+========== k8q3du3je8 (kept) ==========
+
+Example coursework:
+ chatgpt to summarize readings 
+
+Disasters:
+ no 
+
+Elaborate:
+ na 
+
+========== l7cnmp36h9 (kept) ==========
+
+Example coursework:
+ Typically with chatgpt or gemini as a study tool only, using practice problems or asking it to make more so that I can practice on my own and learn, without it giving me answers because that kills the point of learning. 
+
+Disasters:
+ A few friends have academic dishonesty even though it was on assignments they didn't even use AI on. Coincidences end up making it look like AI even though it wasnt, it has kind of made it to force you to be more human in your writing even if you are trying to be thorough and professional. 
+
+Elaborate:
+ AI can be a useful learning tool if students right, if they use it wrong just for answers and without applying themselves to the info it can be a detriment. 
+
+========== lezxx60c70 (kept) ==========
+
+Example coursework:
+ I have never used AI for coursework because it violates UCSD academic integrity policy. 
+
+Disasters:
+ no 
+
+Elaborate:
+ no 
+
+========== ljhysmducq (EXCLUDED) ==========
+attention ok: FALSE | AI flagged: FALSE | time ok: TRUE 
+
+Example coursework:
+ To study 
+
+Disasters:
+ none 
+
+Elaborate:
+ none 
+
+========== lkwlfnt4mo (kept) ==========
+
+Example coursework:
+ I used AI to help me study for my midterm. 
+
+Disasters:
+ No 
+
+Elaborate:
+ No 
+
+========== ls78bsnrhx (kept) ==========
+
+Example coursework:
+ I’ll make my own study guide and input it into any ai system and have it ask me questions so I could practice active recall 
+
+Disasters:
+ No 
+
+Elaborate:
+ No 
+
+========== lsomlmoqzy (kept) ==========
+
+Example coursework:
+ I use it to help make study tools for coursework. For example, for Italian class I give it the content I am learning and I have it explain it to me and then produce flashcards and practice questions. 
+
+Disasters:
+ N/A 
+
+Elaborate:
+ I find it more helpful when teachers tell me how I can use AI properly in courses. 
+
+========== m2s7cxbb16 (kept) ==========
+
+Example coursework:
+ chatgpt: study guides for midterms and finals
+claude: summarizing readings, rephrasing sentences and changing words 
+
+Disasters:
+ in courses with heavy writing assignments, we have been forced to change our way writing to prevent being falsely accused of using ai. for instance, ai use of em dashes has forced us to find a different way to write that does not involve using em dashes. 
+
+Elaborate:
+ n/a 
+
+========== m936a9j4yq (kept) ==========
+
+Example coursework:
+ I've used AI if the course demands it for whatever reason. I will only use AI as a last resort for most circumstances outside some STEM classes, but it is a useful tool in understanding complex physics, calculus, or chemistry without immediate access to supplemental instruction or private tutoring 
+
+Disasters:
+ Surprisingly no 
+
+Elaborate:
+ It's definitely worthy of discussion as both weal and woe (helpful and harmful) 
+
+========== memjr9a8am (kept) ==========
+
+Example coursework:
+ My main use of AI tools is to help breakdown math questions that don't make sense to me. If the breakdown provided doesn't make enough sense, I'll then ask questions further explaining areas I'm confused about. For instance, there was a derivative question I couldn't figure out on my own and used the tool to help me. 
+
+Disasters:
+ I haven't heard of any AI disasters, but I've noticed general overreliance on AI among some of my friends/acquaintances that I think detract from their academic experience. 
+
+Elaborate:
+ I think the discussion of AI in education has to be very nuanced. It's kind of the epitome of too much of a good thing. When used as an aid, it's beneficial and helpful, but as a crutch it's secretly costly to peoples' intelligence, integrity, and ability to think. 
+
+========== mewf2tmfm0 (EXCLUDED) ==========
+attention ok: FALSE | AI flagged: FALSE | time ok: TRUE 
+
+Example coursework:
+ I use it mainly as a study tool. I use it to help explain processes that I don't understand and I also use it for practice quizzes to help study for an exam. I also use it to proofread my writing. 
+
+Disasters:
+ I've heard about professors using AI-generated PowerPoints or exams. But I haven't heard about any other issues 
+
+Elaborate:
+ On the one where we were supposed to click strongly disagree, I accidentally read it too fast/wrong, so I put strongly agree by accident. also I think alot of students lean towards ai use because the professors don't explain things throughly sometimes. 
+
+========== mh5ggpcghm (kept) ==========
+
+Example coursework:
+ I used it to create quiz questions for me to practice before an exam. I uploaded notes and asked it to create 25-30 questions that are difficult then I hone in on one topic or do more questions. 
+
+Disasters:
+ I've heard about a student who tried to use smart glasses in an exam. In some assignments where we have to peer review someone's writing sample, it is kind of obvious when they've used AI to write it. Growing up, not everyone was good at expressing themselves through writing and that's fine. However, lately everyone has gotten suspiciously eloquent in their writing; they all tend to sound the same. 
+
+Elaborate:
+ I am concerned about the younger generation who has never sat with a question and really thought about it. I am worried that thinking and writing will be streamlined and made 'efficient/productive' with AI use. Whenever I use LinkedIn, it's so eerie how everyone sounds the exact same. I like it when I can hear someone's voice through their words but I'm worried we won't have that anymore. 
+
+========== mhbmmj57by (kept) ==========
+
+Example coursework:
+ I mostly use Ai to study, so I upload my notes/slideshow and I ask it to explain the material to me with a bit more detail especially if its complex information that I need broken down. 
+
+Disasters:
+ not yet but professors have become very smart when it comes to catching the use of AI 
+
+Elaborate:
+ no 
+
+========== mjeph2sg9c (EXCLUDED) ==========
+attention ok: FALSE | AI flagged: FALSE | time ok: TRUE 
+
+Example coursework:
+ When I use AI, which isn't too often, it's usually just to generate study guide or problems for me to work on before exams. 
+
+Disasters:
+ No I have not 
+
+Elaborate:
+ N/A 
+
+========== mnsv0e2oqj (EXCLUDED) ==========
+attention ok: FALSE | AI flagged: FALSE | time ok: TRUE 
+
+Example coursework:
+ To create quiz questions and to help with studying or understanding a concept. 
+
+Disasters:
+ No 
+
+Elaborate:
+ NO 
+
+========== mqptz47xcl (kept) ==========
+
+Example coursework:
+ A specific example of using AI tools in my coursework would be for Chemistry. When given worksheets and homeworks that I don't understand I've used Gemini to help me understand and break down the topics in order for me to understand the topics I struggle on. 
+
+Disasters:
+ I have not heard of any. 
+
+Elaborate:
+ Nope! 
+
+========== mvlsha8rdr (kept) ==========
+
+Example coursework:
+ I used Claude to summarize lecture slides before my midterm when I was running late and did not have time to go through all slides. I asked it to combine my lecture slides and videos and give a guide with explanations that I could use to study right before. I used the slides it made to study. 
+
+Disasters:
+ Not so far 
+
+Elaborate:
+ - 
+
+========== my23mvsq5b (kept) ==========
+
+Example coursework:
+ Some moments, I have inputted a response into AI and had it give me suggestions on my grammar. I have also used it to help generate study questions or make a study guide for me. For example, my last midterm, I used Gemini to generate a study guide by inputting my lecture notes and used that study guide to practice before my midterm. 
+
+Disasters:
+ I have not heard of any so far. 
+
+Elaborate:
+ No. 
+
+========== myu4u2r5kc (kept) ==========
+
+Example coursework:
+ I often ask it to generate practice questions when studying for exams. I usually use gemini because I like the format of their interactive practice exams. I will often upload notes and give it a number of practice exam questions to give me. 
+
+Disasters:
+ I have not. 
+
+Elaborate:
+ Nope! 
+
+========== nhqowpmuuw (kept) ==========
+
+Example coursework:
+ I've used it to generate emails so I sound professional. I've also used it to double check my work with the assigned rubric to make sure I'm hitting all the checkpoints to get a full score 
+
+Disasters:
+ Students using AI on big assignments/projects where it's super obvious that they've copy and pasted directly from AI 
+
+Elaborate:
+ N/A 
+
+========== onmhrucpkl (kept) ==========
+
+Example coursework:
+ I used to use ChatGPT to make flashcards/study materials for me, but I don't anymore. I frequently use (3-5 times a week) the Gemini AI Overview feature to quickly get information/understand a concept at a surface level, then go deeper with further links. 
+
+Disasters:
+ N/A. First year in the first quarter, so not knowledgeable about the qualms about AI at school yet. 
+
+Elaborate:
+ I think AI can be beneficial by easing the workload of many people, especially in research, but it can also lead to cognitive decline easily. 
+
+========== ooqert322k (EXCLUDED) ==========
+attention ok: TRUE | AI flagged: TRUE | time ok: TRUE 
+
+Example coursework:
+ For a recent event-planning task, I needed to brainstorm creative ideas for an upcoming party. I used Gemini to generate a variety of unique theme concepts, matching menu suggestions, and interactive group activities tailored to my guest list. For example, I asked the AI to suggest low-prep, budget-friendly themes for a casual backyard gathering, and it proposed a nostalgic 90s throwback night complete with a periwinkle and neon color palette, retro snack pairings, and a trivia game. I used its response as a starting point to narrow down the final theme and build out my shopping and prep checklist. 
+
+Disasters:
+ Yes, identical perspectives in lectures 
+
+Elaborate:
+ no 
+
+========== opd85oefch (kept) ==========
+
+Example coursework:
+ I was instructed to use the AI powered retouch and select tools in Photoshop and Lightroom for a graphic design assignment for small retouches and automatically selecting areas like the background and parts of the subject. I was also instructed to use revision based AI like grammarly to spellcheck and look for smaller writing mistakes I might have missed on a longer text in a writing course. 
+
+Disasters:
+ I have not heard of any incidents at UCSD 
+
+Elaborate:
+ nope 
+
+========== or455cl3f1 (kept) ==========
+
+Example coursework:
+ I typically use AI to create study guides for my midterms/finals. 
+
+Disasters:
+ One example is when 75% of people in my CCE class used AI to write a paper. 
+
+Elaborate:
+ NA 
+
+========== or7dq8mf26 (kept) ==========
+
+Example coursework:
+ in research classes in which we needed to alter code to analyze data 
+
+Disasters:
+ n/a 
+
+Elaborate:
+ i think AI devalues the degree and the education received. a degree is supposed to be a symbol of the work that was put in and the things learned, it is supposed to reflect your knowledge and using AI tools to get it is counterintuitive 
+
+========== oxxcllttka (kept) ==========
+
+Example coursework:
+ I was reviewing a chapter for my chemistry course, and had Gemini develop a study guide on the chapter for me to study. 
+
+Disasters:
+ Students having AI do their work for them 
+
+Elaborate:
+ no 
+
+========== p8fg26lhg2 (kept) ==========
+
+Example coursework:
+ I have used the NotebookLLM for a psychology class to generate a practice exam. 
+
+Disasters:
+ No 
+
+Elaborate:
+ No 
+
+========== pd2chwqyvy (kept) ==========
+
+Example coursework:
+ I use AI to summarize long readings or brainstorm vague topic ideas. 
+
+Disasters:
+ AI gave incorrect answers for assignment quizzes. 
+
+Elaborate:
+ No 
+
+========== pn9vdhujlo (kept) ==========
+
+Example coursework:
+ I don't like to use AI in my coursework. I'm not sure if it counts, but when I search things up on Google, it gives me the AI google overview and I don't know how to get rid of it, so I end up just using it. 
+
+Disasters:
+ students using AI on assignments where professors explicitly say not to end up getting a failing grade. 
+
+Elaborate:
+ n/a 
+
+========== py570mnfq1 (EXCLUDED) ==========
+attention ok: TRUE | AI flagged: TRUE | time ok: TRUE 
+
+Example coursework:
+ I typically use AI to help me clean up my work. I'll use grammarly to check my writing for grammar and spelling errors, and I'll use ChatGPT to help me debug code or check my work (writing or code) against a given rubric. I'll also use ChatGPT to summarize texts to get a quick idea of them 
+
+Disasters:
+ I wasn't a part of this course, but Dr. Steiner in PSYC 071 mentioned how last year in PSYC 071, many of his students would turn in blatantly AI-generated research reports and lie about its authenticity when confronted, prompting him to revamp the format of the research report assignment, opting to making the introduction and discussion sections (the hardest sections) of the report an in class writing assignment under a lockdown browser. It seemed extremely unfair that future students and my class had to suffer through essentially 2 extra assessements because people relied too heavily on AI to pass. 
+
+Elaborate:
+ Done in the right way, AI can be an extremely useful tool for academia since it can bridge gaps in our thinking to expedite our output. However, it is equally as harmful to academia since it allows people to completely outsource their critical thinking onto a program that can effectively do anything, ultimately hurting the user as they are disregarding the most important part of being an academic: learning and thinking for yourself. 
+
+========== q7uacc6hob (EXCLUDED) ==========
+attention ok: FALSE | AI flagged: FALSE | time ok: FALSE 
+
+Example coursework:
+ Claude to explain what I do not know. 
+
+Disasters:
+ I have not. 
+
+Elaborate:
+ No 
+
+========== qf2llvjq1n (kept) ==========
+
+Example coursework:
+ I use AI to create practice flashcards by inputing podcasted lecture transcripts. I use quizlet and it generates study guides, tests, and practice questions that help with studying. I use AI resources to help with studying . 
+
+Disasters:
+ N/A 
+
+Elaborate:
+ N/A 
+
+========== r0bn0opyqp (kept) ==========
+
+Example coursework:
+ Typically, I use AI in order to assist me with my homework. So, I have long readings for one of my classes which I sometimes can not get to. I typically only need to know the summary for class rather than more in depth. So, I ask ChatGPT to create a summary of the reading if I do not have time to skim over the reading myself. 
+
+Disasters:
+ No I have not. 
+
+Elaborate:
+ I would like to add that although I do use AI sometimes, I always put it into my own words. I always use it as an assistant rather than blatantly copying down what it writes. 
+
+========== r5tkomh0kb (kept) ==========
+
+Example coursework:
+ The most common thing when it comes to AI tools that I use are creating study resources or flashcards to help me study for exams. Usually I like to make sure I am well prepared and quizzed correctly for an exam so I send in my notes that I take from classes and ask ChatGPT to create study guides/quizzes or flashcards for me to use while studying. 
+
+Disasters:
+ Instructors explained to not use AI on assignments and students work ended up showing 100% AI on an AI checker 
+
+Elaborate:
+ N/A 
+
+========== r65pvcmvae (EXCLUDED) ==========
+attention ok: TRUE | AI flagged: FALSE | time ok: FALSE 
+
+Example coursework:
+ N/A 
+
+Disasters:
+ Nah not really. Don't really use 
+
+Elaborate:
+ N/A- 
+
+========== rkus1qovr0 (kept) ==========
+
+Example coursework:
+ I was in an electronic music class and used ai to help teach me the content and step by step how to use and navigate the online music tool I was required to use (Abelton). 
+
+Disasters:
+ I heard about a teacher using it for slides and they did not make sense to what was actually said in lecture 
+
+Elaborate:
+ It can be a tool but obviously there’s balance. I think that hate or like it it’s here to stay however so teachers should start to maybe work with it. 
+
+========== rqzw8uqz5l (kept) ==========
+
+Example coursework:
+ I ask for study guides and summaries. For example, I will sometimes use ChatGPT lecture slides to summarize in order to obtain information quicker. 
+
+Disasters:
+ Not a specific one, but I am aware that previous online and asynchronous courses are slowly transitioning to in person lectures and attendance due to increase use of AI and increasing distrust between teachers to students for exams.
+ 
+
+Elaborate:
+ No. 
+
+========== s0r1kd0xvc (kept) ==========
+
+Example coursework:
+ I often use it for study guides, creating them as some courses do not provide any 
+
+Disasters:
+ While I was taking CS courses, many students were accused of using AI to write their code. Often failing the whole course. 
+
+Elaborate:
+ I believe AI can be used for good, like tool rather than a crutch 
+
+========== sdr1t5d5ev (kept) ==========
+
+Example coursework:
+ claude for coding and data analysis 
+
+Disasters:
+ n/a 
+
+Elaborate:
+ n/a 
+
+========== sfswn9bufv (kept) ==========
+
+Example coursework:
+ I usually use Gemini as a research engine to streamline information that I might be looking for. However, I make sure to fact check the information that I am given before using it. I then use that information to formulate my writing or maybe the answer to a question that I was given. For example, for a community college music class, I had to write about Mozart's early life, so I asked Gemini to tell me about his upbringing and background, subsequently using that information to write my paper. Another way I use Gemini is to summarize key points from readings/articles that are given to me. Thus, I can make sure that I am not missing any key details due to a lack of attention, especially if the reading is long. 
+
+Disasters:
+ I have not 
+
+Elaborate:
+ I believe that dependence on AI being good or bad is entirely dependent on how it is used. In many situations it can be used as a resource to enhance a student's understanding and save time, but in just as many situations it results in an over-dependence on it and a subsequent lack of skill/knowledge actually being learned by students (especially in courses that they should be learning from for their prospective careers); It matters not how a student uses AI for pointless GE's that will not benefit their career path in anyway (i.e. someone who wants to be an aerospace engineer, but is forced by the school to take a music class as an art GE). 
+
+========== sypw6kyxsy (kept) ==========
+
+Example coursework:
+ I usually use ai to help me brainstorm ideas for upcoming projects based on my strengths and prior knowledge in the class to choose a project topic that will be easy for me to do. 
+
+Disasters:
+ i had a professor make an exam using ai that was not very reflective of what parts of the course were taught to a deeper level than others. 
+
+Elaborate:
+ no 
+
+========== t0o1654gbd (kept) ==========
+
+Example coursework:
+ Recently when using AI with coursework, I use chatGPT. I typically use it for one of my harder courses to further explain course content and answer questions I have about the material. I also ask it to generate study guides and practice problems for all my classes before exams. I do this by inputting course lectures and asking it to make a study guide and practice problems using only whats on the slides. 
+
+Disasters:
+ I have not 
+
+Elaborate:
+ no 
+
+========== t3bm4uumzf (kept) ==========
+
+Example coursework:
+ when i have errors pop up in my coding, i use AI to help me understand what the error is and why 
+
+Disasters:
+ none 
+
+Elaborate:
+ none 
+
+========== t8uetl896c (kept) ==========
+
+Example coursework:
+ After writing an email, I asked ChatGPT if my response was clear and grammatically correct. I cross-referenced ChatGPT's response with my written email to make sure it was clear and grammatically correct. 
+
+Disasters:
+ I have never experienced or heard about any AI disasters in my courses at UCSD. 
+
+Elaborate:
+ N/A 
+
+========== tb8ofcb5ha (kept) ==========
+
+Example coursework:
+ I use it a lot for homework. I remember in high school when Chat first came out, I would mess around with it and have fun with it as well. Most recently, I have been using Chat to help me with my lab reports and help me write scientifically and concisely. 
+
+Disasters:
+ N/A 
+
+Elaborate:
+ N/A 
+
+========== tbcf0da1jj (kept) ==========
+
+Example coursework:
+ I have been using AI lately for help with assignments where I am unclear about how to do the steps in the assignment. I will have AI give me more broken-down steps for each specific step, even though I am still doing the work on my own. I used Claude. 
+
+Disasters:
+ No, I haven't heard of any 
+
+Elaborate:
+ No 
+
+========== tk52yr2a7m (kept) ==========
+
+Example coursework:
+ For classes that allow AI usage, I usually go to Gemini or ChatGPT to do academically allowed activities like creating a study guide, so I get all my notes and ask them to make a study guide, with examples. For one of my data science classes I use the AI tutor to help on my questions. 
+
+Disasters:
+ An AI disaster was me hearing about some people getting caught for AI on their essay that clearly prohibited it, and it was a lot more than one. It surprised me because it was very clear in this class that we couldn't use AI and still so many people decided to use it which is frightening. 
+
+Elaborate:
+ N/A 
+
+========== ubxx66uj7a (EXCLUDED) ==========
+attention ok: TRUE | AI flagged: FALSE | time ok: FALSE 
+
+Example coursework:
+ I use AI to help me understand concepts that I don't understand in lecture 
+
+Disasters:
+ I've heard about students being caught for using AI and getting in trouble for it. 
+
+Elaborate:
+ I'm just a bit worried about my own self becoming less smart and AI replacing humans in certain fields of work. 
+
+========== ucnnw1zl8q (kept) ==========
+
+Example coursework:
+ I use AI to help quiz me before exams. I upload powerpoint lectures and then AI generates practice exams for me. It explains why I got something wrong and will also provide more information if I don't fully understand a topic. 
+
+Disasters:
+ Not yet, but I'm sure there are stories. 
+
+Elaborate:
+ No, I just hope it becomes more of a positive rather than a negative. 
+
+========== uhxvypwmv6 (kept) ==========
+
+Example coursework:
+ I generally do not use AI in my coursework because I tend to view generative AI for day-to-day tasks as more harmful than helpful.  However, I have used it at times to help create study methods for me to prepare for exams when I feel it would be very beneficial. 
+
+Disasters:
+ No. 
+
+Elaborate:
+ No 
+
+========== uxbn3bhewh (kept) ==========
+
+Example coursework:
+ I use AI to help draft out emails (making them sound more professional), asking recipes, which ingredients are in season, editing pictures, ask opinions on decisions, to make/summarize content for exams, creating flashcards. 
+
+Disasters:
+ I have had professors having mixed opinions on AI generated content where I had someone completely make up a source in a writing class which did not exist. 
+
+Elaborate:
+ No 
+
+========== uzjyb4d8ve (EXCLUDED) ==========
+attention ok: TRUE | AI flagged: TRUE | time ok: TRUE 
+
+Example coursework:
+ I use ChatGPT to clarify complex concepts and organize my lecture notes. For example, in my Evolution and Behavior course, I asked ChatGPT to explain threat displays in western capercaillies and hooded seals. I used its response to supplement my notes and better understand their evolutionary significance. 
+
+Disasters:
+ I haven't experienced any major AI disasters in my courses at UCSD. However, I've encountered AI-generated study materials that contained incorrect information or didn't align with lecture content. This has taught me to double-check AI responses against my course materials. 
+
+Elaborate:
+ I find AI especially helpful in making educational materials more accessible by simplifying complex concepts and organizing information into visual aids. I believe AI should supplement learning rather than replace critical thinking and independent problem-solving. 
+
+========== v3on4qd6ce (kept) ==========
+
+Example coursework:
+ I usually upload a PDF of my lab manuals to Copilot to help me summarize the lab and concepts I should know going into the lab. I really enjoy that I can then ask Copilot clarification questions and I am usually very satisfied with the responses. 
+
+Disasters:
+ No 
+
+Elaborate:
+ No 
+
+========== v9d3c310or (EXCLUDED) ==========
+attention ok: TRUE | AI flagged: FALSE | time ok: FALSE 
+
+Example coursework:
+ While studying for my PSYC-060 midterms, I like to input the study guide, practice tests, and some notes from the course and having Chat GPT create a rubric to follow when studying and generate practice midterms to test what I still need to work on learning. 
+
+Disasters:
+ I once saw a girl next to me completely Chat GPT the entire written midterm. She typed the prompt into her phone and copied word for word what Chat gave her onto her computer during the midterm. 
+
+Elaborate:
+ N/A 
+
+========== vd84rfjucr (EXCLUDED) ==========
+attention ok: FALSE | AI flagged: FALSE | time ok: TRUE 
+
+Example coursework:
+ making an outline for project
+ 
+
+Disasters:
+ none
+ 
+
+Elaborate:
+ none
+ 
+
+========== vhg6wxtn8w (kept) ==========
+
+Example coursework:
+ I used Gemini notebook to help summarize lecture slides to create notes when I miss the lectures. 
+
+Disasters:
+ I personally haven’t experience any AI disasters in my course, only hearing issues on why depending on ai can be detrimental to learning. 
+
+Elaborate:
+ Not really 
+
+========== vlkkqpld05 (kept) ==========
+
+Example coursework:
+ I usually use AI to summarize, putting all of my notes / previous study guides and quizzes into a platform such as chatGPT to make summaries of what I need to focus on for my upcoming exam (usually in hard stem subjects). 
+
+Disasters:
+ na 
+
+Elaborate:
+ na 
+
+========== vlupms86au (kept) ==========
+
+Example coursework:
+ I had an exam for my cybernetics class, and I fed Perplexity AI a Quizlet study guide for the exam, and then asked Perplexity to quiz me until I understood enough. 
+
+Disasters:
+ I haven't seen much in particular; the biggest disaster I've seen is a multitude of students using Claude AI in lecture right before a quiz to summarize a reading. However, the instructor had promoted the use of AI to summarize readings, so it makes sense. 
+
+Elaborate:
+ No 
+
+========== vnqls9dvpm (kept) ==========
+
+Example coursework:
+ I very rarely use AI for my coursework. If I do, it is typically to find specific sources or the location of quotes in texts that I have read. I might ask "where in [text] do they discuss  ____?". AI will typically give me a page range, and then I can find it from there. 
+
+Disasters:
+ I haven't heard of any "disasters", but I was doing a group project the other day in discussion section, and I suspected one of my groupmates was using AI. It was an online discussion, so I couldn't see what he was doing. However, it looked like he was just copy and pasting text into the shared document. When another groupmate and I asked him if he was pasting it, he claimed that the ping was just slow, which is why we weren't seeing him type out all the words. I felt uneasy because I didn't want to get in trouble, so I ended up rewriting the answers. 
+
+Elaborate:
+ I am generally against the use of AI in education. However, I do think that interacting with AI will be inevitable in the future. 
+
+========== w1w7ukm1q5 (kept) ==========
+
+Example coursework:
+ i used an ai tool to construct a study guide for a midterm for a chemistry class. i asked the AI to take my notes from lecture slides and construct an easy to remember study guide to prepare me for a college-level exam 
+
+Disasters:
+ not myself, but I feel like if anything TA's can benefit from using AI in their lesson plans as many discussions feel boring and disengaging 
+
+Elaborate:
+ i think AI should be viewed as a very helpful tool as it tends to benefit students more than hurt them. teachers assign way too much work sometimes and with the personal day to day processes of life, we sometimes need a tool that can alleviate some of the added stress of large workloads from class requirements. 
+
+========== wh9p6c3e3n (kept) ==========
+
+Example coursework:
+ I've only really used it a couple of times and it was a long time ago. I think it was just for answering questions quickly in a worksheet rather than finding the answers individually in the textbook. 
+
+Disasters:
+ I haven't heard any 
+
+Elaborate:
+ No 
+
+========== wnwnseldhv (kept) ==========
+
+Example coursework:
+ I only use AI to confirm information about how concepts work in my neuroscience and psychology classes. I like to find examples of these concepts like how and where brains regions are and how they interact. I also use AI to define words and find synonyms for my assignments. I use siri, google, and occasionally chatGTP 
+
+Disasters:
+ No, this has not happened to me. 
+
+Elaborate:
+ I think AI can be very beneficial, but I do think people rely on it too much. It does worry me when I think about what is real and what is not. It also worries me how intelligent our future humans will be when it comes to critical thinking and problem solving without technology. I do not rely on technology unless it is apple/google maps and I am travelling long distances. 
+
+========== wtnehwlsb5 (kept) ==========
+
+Example coursework:
+ I usually use AI to summarize parts of readings I do not understand or have it explain ideas I didn't understand from lecture, textbook, etc while taking notes or studying for an exam (usually Chat GPT or Claude). I used Chat GPT when studying for my PSYC 2 final by giving it the practice questions at the end of the modules in the textbook since I found those helpful for the first exam and asked it to generate questions similar to that given specific content I thought I needed help with. I have used Claude in order to brainstorm ideas when I had an assignment to write a paper about green infrastructure in relation to climate change and to help me find sources I could use, but I wrote the paper myself. 
+
+Disasters:
+ I have never experienced this but have been told by professors about them noticing when students use AI. For a research paper proposal, my professor noted that a lot of people had similar wording and topics so she suspected that it was the use of AI. 
+
+Elaborate:
+ I think it can be used effectively and whenever I use AI, I strive to make sure I am actually still learning but I think some academic pressure puts students in a place where they feel like they have to use AI to get things done at high quality. I think it could be attributed to laziness in some situations, but I also think the increase in what is expected of students contributes to the feeling that they cannot do it all themselves. 
+
+========== xl98sz3h9r (EXCLUDED) ==========
+attention ok: FALSE | AI flagged: FALSE | time ok: FALSE 
+
+Example coursework:
+ coding 
+
+Disasters:
+ nope 
+
+Elaborate:
+ no 
+
+========== xod78r9rth (kept) ==========
+
+Example coursework:
+ Specifically, I have used AI while creating review practice exams. I've used my own notes, imported them to AI and then asked them to make a practice exam. I used its responses to then further fix my answers and further study. 
+
+Disasters:
+ One of my instructors included a homework assignment that included us using AI to generate multiple outcomes of an experiment for one of our homework assignments, and the general consensus of the class was that we felt as if there was nothing to be gained from this type of assignment. 
+
+Elaborate:
+ I feel as if AI is helpful in terms of helping out or acting as the first step guide to some problems, but the increase in over relying on these tools is harmful for original thoughts to be brought up. 
+
+========== y0zwcakvmc (kept) ==========
+
+Example coursework:
+ I have used AI for coursework where AI is allowed to be used to help generate ideas, brainstorm where I want to take projects, and edit for clarity. Additionally, I have used it to ensure that I have met all aspects of the rubric. 
+
+Disasters:
+ I have heard of students using AI and ending up with very similar work. 
+
+Elaborate:
+ N/A 
+
+========== yex31ek2mg (kept) ==========
+
+Example coursework:
+ Have used AI tool to simplify concepts in my coursework 
+
+Disasters:
+ Bo 
+
+Elaborate:
+ no 
+
+========== z66rnlhrfh (EXCLUDED) ==========
+attention ok: TRUE | AI flagged: TRUE | time ok: TRUE 
+
+Example coursework:
+ I do not use GenAI for coursework regularly. The last time I did so was in my junior year of highschool and I am currently a third-year in college. I tried ChatGBT when it first came out and it seemed like an interesting tool. I used it once to help me write a paper for one of my classes. I had it check my grammar and give me sources. However, as I learned more about generative AI and all the costs associated with it, I decided to keep my usage to a minimum if at all. 
+
+Disasters:
+ My friend is an engineering major. One of her professors uses AI to make extremely confusing tests to do in an incredibly short time. There tests are so confusing and difficult that even the TAs have issue solving it. The professor acknowledges that these questions are difficult, but says the students should be able to solve it because "he can solve them." 
+
+Elaborate:
+ I can acknowledge that GenAI might have a place in automation or doing simple tasks. However, I have a negative view of GenAI as a whole. From the research I've done, the costs outweigh the benefits by good margin. 
+

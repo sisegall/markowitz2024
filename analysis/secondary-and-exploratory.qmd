@@ -1,0 +1,265 @@
+---
+title: "Secondary and exploratory analyses"
+author: "Sarah Segall"
+date: today
+format: html
+execute:
+  warning: false
+  message: false
+---
+
+In the original study, the same model was fit to the author-perception items (intelligent, credible, trustworthy, and their average) and the two author-identity items (written by a human, written by AI).
+
+Trustworthiness, the confirmatory outcome, is in `analyze-ratings.qmd`. It is repeated here so that we can see every Study 2 rating in one table. These models use everyone who finished the study, as in the confirmatory analysis. The exploratory analyses at the end use the AI questionnaire. The code here is also in the replication report.
+
+## Load packages
+
+```{r}
+#| label: setup
+#| message: false
+#| warning: false
+library(tidyverse)  # reading, wrangling, and plotting data
+library(here)       # file paths relative to the project folder (finds markowitz2024.Rproj)
+library(lme4)       # lmer() for linear mixed models
+library(lmerTest)   # adds Satterthwaite df and p-values to lmer()
+library(emmeans)    # estimated marginal means for each summary version
+library(MuMIn)      # r.squaredGLMM(), the R^2 reported in the original paper
+library(assertthat) # assert_that() stops rendering if a sanity check fails
+
+# use Satterthwaite df in emmeans (the default, Kenward-Roger, is slow and differs from lmerTest)
+emm_options(lmer.df = "satterthwaite")
+```
+
+## Read the data
+
+```{r}
+files <- list.files(here("data", "raw", "main"),
+                    pattern = "\\.csv$", full.names = TRUE)
+
+all_data <- read_csv(files, show_col_types = FALSE)
+
+# one finished file per person
+assert_that(n_distinct(all_data$subject_id) == length(files))
+```
+
+Relabeling the conditions. 
+
+```{r}
+#| label: finished
+finished_ids <- all_data %>%
+  filter(measure == "debrief") %>%
+  pull(subject_id)
+
+complete_data <- all_data %>%
+  filter(subject_id %in% finished_ids) %>%
+  mutate(version = recode(version, pnas = "human", gpt = "ai"),
+         version = factor(version, levels = c("human", "ai")))
+```
+
+The eight ratings from Study 2.
+
+```{r}
+#| label: ratings
+study2_measures <- c("clear", "complex", "understand",          # manipulation checks
+                     "intelligent", "credible", "trustworthy",  # author perceptions
+                     "human", "ai")                              # author identity
+
+ratings <- complete_data %>%
+  filter(measure %in% study2_measures) %>%
+  mutate(response = as.numeric(response),
+         stimulus_id = factor(stimulus_id)) %>%
+  select(subject_id, stimulus_id, version, measure, response)
+
+# the confirmatory outcome
+trust <- ratings %>%
+  filter(measure == "trustworthy") %>%
+  select(-measure)
+
+head(trust)
+```
+
+## Comparing every Study 2 rating from replication project next to the original
+
+The same model, with the same singular fit rule, is fit to every Study 2 rating. Following the original paper, intelligence, credibility, and trustworthiness are also averaged into an author perceptions index.
+
+```{r}
+#| label: secondary-fit
+# fit the confirmatory model to one rating and return one row of results
+fit_rating <- function(d, measure_name) {
+  m <- lmer(response ~ version + (1 | subject_id) + (1 | stimulus_id), data = d)
+  singular <- isSingular(m)
+  if (singular) {  # same singular fit rule as the confirmatory model
+    m <- lmer(response ~ version + stimulus_id + (1 | subject_id), data = d)
+  }
+  est <- coef(summary(m))["versionai", ]
+  ci <- confint(m, parm = "versionai", level = .95)
+  emm <- as.data.frame(emmeans(m, ~ version))
+
+  tibble(measure = measure_name,
+         human = emm$emmean[emm$version == "human"],
+         ai = emm$emmean[emm$version == "ai"],
+         B = unname(est["Estimate"]), ci_low = ci[1], ci_high = ci[2],
+         t = unname(est["t value"]), p = unname(est["Pr(>|t|)"]),
+         stimulus_model = if (singular) "fixed (singular fit)" else "random")
+}
+
+item_results <- map_dfr(study2_measures, function(meas) {
+  fit_rating(filter(ratings, measure == meas), meas)
+})
+
+# author perceptions index: the mean of intelligence, credibility, and trustworthiness
+items <- ratings %>%
+  filter(measure %in% c("intelligent", "credible", "trustworthy")) %>%
+  pivot_wider(names_from = measure, values_from = response)
+
+# Cronbach's alpha for the three items (0.88 in the original)
+item_var <- sum(sapply(items[c("intelligent", "credible", "trustworthy")], var))
+total_var <- var(items$intelligent + items$credible + items$trustworthy)
+alpha <- (3 / (3 - 1)) * (1 - item_var / total_var)
+alpha
+
+index <- items %>%
+  mutate(response = (intelligent + credible + trustworthy) / 3)
+index_result <- fit_rating(index, "perceptions_index")
+```
+
+The original estimates are the AI-minus-human differences from Markowitz (2024). The manipulation checks are reported in the text of Study 2, and the other ratings are the differences between the estimated marginal means in Table 1. The original 95% CIs are computed from each B and its *t* (SE = B / *t*).
+
+```{r}
+#| label: secondary-table
+original <- tribble(
+  ~measure,            ~original_b, ~original_t,
+  "clear",                    1.47,       16.70,
+  "complex",                 -1.50,      -19.28,
+  "understand",               1.48,       18.74,
+  "intelligent",             -0.15,       -2.57,
+  "credible",                 0.25,        3.95,
+  "trustworthy",              0.28,        4.63,
+  "perceptions_index",        0.13,        2.44,
+  "human",                    0.51,        5.42,
+  "ai",                      -0.42,       -4.30
+) %>%
+  mutate(original_ci_low = original_b - 1.96 * original_b / original_t,
+         original_ci_high = original_b + 1.96 * original_b / original_t)
+
+secondary_results <- bind_rows(item_results, index_result) %>%
+  left_join(original, by = "measure") %>%
+  mutate(measure = factor(measure, levels = original$measure),
+         # same direction as the original AND p < .05
+         replicated = sign(B) == sign(original_b) & p < .05,
+         original_in_ci = original_b >= ci_low & original_b <= ci_high) %>%
+  arrange(measure)
+
+secondary_results %>%
+  transmute(measure, human = round(human, 2), ai = round(ai, 2),
+            B = round(B, 2),
+            ci = paste0("[", sprintf("%.2f", ci_low), ", ", sprintf("%.2f", ci_high), "]"),
+            t = round(t, 2), p = ifelse(p < .001, "< .001", sprintf("%.3f", p)),
+            original_b, replicated, original_in_ci, stimulus_model)
+```
+
+```{r}
+#| label: fig-secondary
+#| fig-cap: "AI-minus-human difference for each Study 2 rating, in this replication and in the original, with 95% CIs. Points to the right of the dashed line indicate higher ratings for the AI-generated summaries."
+#| fig-width: 7
+#| fig-height: 5
+# stack the replication and original estimates into one long table for plotting
+bind_rows(
+  secondary_results %>%
+    transmute(measure, study = "Replication", estimate = B, ci_low, ci_high),
+  secondary_results %>%
+    transmute(measure, study = "Original (Markowitz, 2024)", estimate = original_b,
+              ci_low = original_ci_low, ci_high = original_ci_high)
+) %>%
+  # one row per rating on the y-axis; the original sits just below the replication
+  mutate(measure = factor(measure, levels = rev(original$measure)),
+         y = as.numeric(measure) + if_else(study == "Replication", .15, -.15)) %>%
+  ggplot(aes(x = estimate, y = y, color = study)) +
+  geom_vline(xintercept = 0, linetype = "dashed") +
+  geom_segment(aes(x = ci_low, xend = ci_high, yend = y)) +
+  geom_point(size = 2.5) +
+  scale_y_continuous(breaks = seq_along(original$measure), labels = rev(original$measure)) +
+  scale_color_manual(values = c("Original (Markowitz, 2024)" = "grey55", "Replication" = "black")) +
+  labs(x = "AI minus human (points on the 1-7 scale)", y = NULL, color = NULL) +
+  theme_minimal(base_size = 13) +
+  theme(legend.position = "bottom")
+```
+
+## Exploratory analyses
+
+These analyses are exploratory and were not part of the confirmatory test.
+
+**Did the effect of summary version differ by paper?** With only five papers, the stimulus variance is hard to estimate, so the raw AI-minus-human difference in trust is shown for each paper.
+
+```{r}
+#| label: fig-per-paper
+#| fig-cap: "Mean trustworthiness for each paper and summary version. Lines connect the two versions of the same paper."
+#| fig-width: 7
+#| fig-height: 4
+paper_topics <- c("1507704112" = "Adenosine/dopamine\nreceptors",
+                  "1809962115" = "Subduction zone\ntemperatures",
+                  "1902227116" = "Heparan sulfate\nin sepsis",
+                  "2004900117" = "Titin oxidation\nin heart muscle",
+                  "2220518120" = "DNA in a\nbacteriophage capsid")
+
+per_paper <- trust %>%
+  group_by(stimulus_id, version) %>%
+  summarise(mean_rating = mean(response), n = n(), .groups = "drop") %>%
+  mutate(topic = paper_topics[as.character(stimulus_id)])
+
+# AI minus human for each paper
+per_paper %>%
+  select(topic, version, mean_rating) %>%
+  pivot_wider(names_from = version, values_from = mean_rating) %>%
+  mutate(ai_minus_human = round(ai - human, 2))
+
+ggplot(per_paper, aes(x = version, y = mean_rating, group = topic)) +
+  geom_line(color = "grey60") +
+  geom_point(aes(color = version), size = 3) +
+  facet_wrap(~ topic, nrow = 1) +
+  scale_color_manual(values = c(human = "#0072B2", ai = "#E69F00")) +
+  scale_x_discrete(labels = c(human = "Human", ai = "AI")) +
+  labs(x = "Summary version", y = "Mean trustworthiness (1-7)") +
+  theme_minimal(base_size = 11) +
+  theme(legend.position = "none")
+```
+
+**Did AI use or confidence in detecting AI change the effects?** Two items from the end-of-study AI questionnaire are used as person-level moderators: how often participants use AI for coursework (coded 0 = Never to 7 = More than once a day) and agreement with "I am confident in my ability to detect AI-generated text" (1-7). Each moderator is mean-centered and crossed with summary version for trust and for the two authorship ratings. These models use stimulus as a fixed effect to avoid singular fits. Since there are lots of tests (six in total) and no correction, take any single *p* < .05 with a grain of salt.
+
+```{r}
+#| label: exploratory-moderators
+freq_levels <- c("Never", "Less than once a month", "About once a month",
+                 "Several times a month", "About once a week", "Several times a week",
+                 "About once a day", "More than once a day")
+
+person_ai <- complete_data %>%
+  filter(measure %in% c("ai_freq_coursework", "ai_stmt_detect")) %>%
+  select(subject_id, measure, response) %>%
+  pivot_wider(names_from = measure, values_from = response) %>%
+  mutate(ai_freq = match(ai_freq_coursework, freq_levels) - 1,  # 0-7
+         ai_detect = as.numeric(ai_stmt_detect),                 # 1-7
+         ai_freq_c = ai_freq - mean(ai_freq),
+         ai_detect_c = ai_detect - mean(ai_detect))
+
+# how often participants use AI for coursework
+person_ai %>% count(ai_freq_coursework = factor(ai_freq_coursework, levels = freq_levels))
+
+# fit version x moderator for one rating and return the interaction term
+fit_moderator <- function(rating_name, moderator) {
+  d <- ratings %>%
+    filter(measure == rating_name) %>%
+    left_join(select(person_ai, subject_id, ai_freq_c, ai_detect_c), by = "subject_id")
+  f <- as.formula(paste0("response ~ version * ", moderator, " + stimulus_id + (1 | subject_id)"))
+  term <- paste0("versionai:", moderator)
+  est <- coef(summary(lmer(f, data = d)))[term, ]
+  tibble(rating = rating_name, moderator = moderator,
+         interaction_B = unname(est["Estimate"]), se = unname(est["Std. Error"]),
+         t = unname(est["t value"]), p = unname(est["Pr(>|t|)"]))
+}
+
+moderator_results <- expand_grid(rating = c("trustworthy", "human", "ai"),
+                                 moderator = c("ai_freq_c", "ai_detect_c")) %>%
+  pmap_dfr(function(rating, moderator) fit_moderator(rating, moderator))
+
+moderator_results %>% mutate(across(where(is.numeric), ~ round(.x, 3)))
+```

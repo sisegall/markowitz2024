@@ -1,0 +1,85 @@
+---
+title: "Participant demographics"
+author: "Sarah Segall"
+date: today
+format: html
+execute:
+  warning: false
+  message: false
+---
+
+These numbers describe everyone who finished the main study (the confirmatory sample). This code is also in the replication report.
+
+```{r}
+#| label: setup
+#| message: false
+#| warning: false
+library(tidyverse)
+library(here)
+```
+
+```{r}
+files <- list.files(here("data", "raw", "main"),
+                    pattern = "\\.csv$", full.names = TRUE)
+
+all_data <- read_csv(files, show_col_types = FALSE)
+```
+Relabeling the conditions. 
+
+```{r}
+#| label: finished
+finished_ids <- all_data %>%
+  filter(measure == "debrief") %>%
+  pull(subject_id)
+
+complete_data <- all_data %>%
+  filter(subject_id %in% finished_ids) %>%
+  mutate(version = recode(version, pnas = "human", gpt = "ai"),
+         version = factor(version, levels = c("human", "ai")))
+```
+
+## Demographics
+
+```{r}
+#| label: demographics
+# one row per participant with the demographic answers
+demo <- complete_data %>%
+  filter(measure %in% c("age", "gender", "ethnicity", "ideology", 
+                        "year_in_school", "native_english", "major")) %>%
+  select(subject_id, measure, response) %>%
+  pivot_wider(names_from = measure, values_from = response) %>%
+  mutate(age = as.numeric(age),
+         ideology = as.numeric(ideology)) # 1= extremely liberal, 7 = extremely conservative
+
+# N
+n_total <- nrow(demo)
+
+# age and political ideology
+demo %>%
+  summarise(n = n(),
+            mean_age = mean(age), sd_age = sd(age),
+            min_age = min(age), max_age = max(age),
+            mean_ideology = mean(ideology), sd_ideology = sd(ideology))
+
+# gender (% of participants)
+demo %>%
+  count(gender, sort = TRUE) %>%
+  mutate(percent = round(100 * n / n_total, 1))
+
+# race/ethnicity was select-all-that-apply, saved as "A; B". Splitting the answers counts
+# each person once in every group they chose, so the percentages add up to more than 100
+demo %>%
+  separate_longer_delim(ethnicity, delim = "; ") %>%
+  count(ethnicity, sort = TRUE) %>%
+  mutate(percent = round(100 * n / n_total, 1))
+
+# year in school and native language
+demo %>% count(year_in_school)
+demo %>% count(native_english)
+
+# time to finish the study in minutes
+times %>%
+  summarise(median_minutes = median(minutes),
+            mean_minutes = mean(minutes), sd_minutes = sd(minutes),
+            min_minutes = min(minutes), max_minutes = max(minutes))
+```

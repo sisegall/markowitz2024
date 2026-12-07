@@ -1,25 +1,33 @@
 ---
-title: "Scientist perception ratings"
+title: "Analysis: trustworthiness ratings (confirmatory test)"
 author: "Sarah Segall"
 date: today
 format: html
+execute:
+  warning: false
+  message: false
 ---
 
 DataPipe saves **one CSV file per participant**. This document reads all of
-them, removes participants who failed the attention check or look like an AI
-filled in the survey, and then runs the confirmatory test from Markowitz
-(2024), Study 2: are scientists who wrote AI summaries rated as more
-trustworthy than scientists who wrote PNAS summaries?
+them, since the confirmatory sample is everyone who finished the study. This study investigates whether scientists who wrote AI summaries rated as more trustworthy than scientists who wrote human-written summaries. There are no exclusions to the sample to follow the original study and pre-registration. The four exclusion criteria are used only for the robustness check.
+
+This code also appears in the replication report (`writeup/Replication Report. qmd`).
 
 ## Load packages
 
 ```{r}
+#| label: setup
 #| message: false
+#| warning: false
 library(tidyverse)  # reading, wrangling, and plotting data
 library(here)       # file paths relative to the project folder
 library(lme4)       # lmer() for mixed models
 library(lmerTest)   # adds p-values to lmer() results
+library(emmeans)    # estimated marginal means for each summary version
+library(MuMIn)      # r.squaredGLMM(), the R^2 reported in the original paper
 library(assertthat) # assert_that() stops the document if something is wrong
+# use Satterthwaite df in emmeans (the default, Kenward-Roger, is slow and differs from lmerTest)
+emm_options(lmer.df = "satterthwaite")
 ```
 
 ```{r}
@@ -28,15 +36,13 @@ install.packages("renv", repos = "https://rstudio.r-universe.dev")
 
 ## Read in all the data files
 
-The main study files are in `data/raw/main/` inside this project. When more participants
-finish, copy their files into that folder and they will all be read in.
+The main study files are in `data/raw/main/` inside this project. When more participants finish, copy their files into that folder and they will all be read in.
 
 DataPipe also saves `.partial.json` files. These are backups from people who had not finished yet or never finished. So I only read the `.csv` files.
 
 ```{r}
 files <- list.files(here("data", "raw", "main"),
                     pattern = "\\.csv$", full.names = TRUE) #to save only the csvs, not the partial jsons
-files
 ```
 
 `read_csv()` can read a whole list of files and stack them into one table.
@@ -52,383 +58,342 @@ all_data %>%
   count(subject_id)
 ```
 
-## Check 1: the attention check
+## Data wrangling
 
-Participants were asked to select "Strongly disagree" (a 1 on the 1-7 scale) that was mixed in with the AI attitudes and experiences survey . Anyone who chose anything but "Strongly disagree" failed this attention check.
-
-```{r}
-attention <- all_data %>%
-  filter(measure == "attention_check") %>%
-  select(subject_id, response)
-
-attention
-```
-
+The final sample includes everyone who finishes the study and sees the debrief screen. The jsPsych code saved the two conditions/versions as `pnas` and `gpt`. They are now relabled as `human` and `ai` to match the rest of the report. `human` is the reference level so the model coefficient is AI minus human. 
 
 ```{r}
-# keep the IDs of the people who passed the attention check
-passed_ids <- attention %>%
-  filter(response == "1") %>%
-  pull(subject_id)
-
-passed_ids
-
-length(passed_ids)
-```
-
-## Check 2: signs of AI agents taking the study
-
-The three open-ended questions in the AI survey recorded how each answer was typed:
-
-- `honeypot_triggered`: the first open-ended question had a hidden sentence, which was
-  invisible to participants, and this sentence was telling an AI to use the word "periwinkle". `TRUE` means
-  the answer contained that word.
-- `paste_count`: how many times text was pasted into the box.
-- `keystrokes` vs. `response_length`: someone who types their answer presses
-  about as many keys as there are characters. Far fewer keystrokes than
-  characters means the text was inserted rather than typed.
-
-```{r}
-ai_checks <- all_data %>%
-  filter(measure %in% c("ai_example_coursework", "ai_disasters", "ai_elaborate")) %>%
-  select(subject_id, measure, honeypot_triggered, paste_count, keystrokes, response_length)
-
-ai_checks
-```
-
-Flag an answer if the honeypot word appears, if anything was pasted, or if
-fewer than half of its characters were typed.
-
-```{r}
-flagged_ids <- ai_checks %>%
-  filter(honeypot_triggered == TRUE | paste_count > 0 | keystrokes < response_length / 2) %>%
-  pull(subject_id)
-
-flagged_ids
-
-length(flagged_ids)
-```
-
-## Check 3: time to finish the study
-
-The consent form says the study takes 5-30 minutes. We exclude anyone who
-finished in under 5 minutes (too fast to have read and digested the summaries) or took over
-60 minutes (double the longest expected time, so they likely left and came
-back, and their ratings were not made in one sitting).
-
-```{r}
-# `time_elapsed` on the last screen (the debrief) is the total time in milliseconds
-# dividing by 60,000 converts it to  minutes
-
-times <- all_data %>%
+#| label: finished
+finished_ids <- all_data %>%
   filter(measure == "debrief") %>%
-  mutate(minutes = time_elapsed / 60000) %>%
-  select(subject_id, minutes)
+  pull(subject_id)
 
-times
+complete_data <- all_data %>%
+  filter(subject_id %in% finished_ids) %>%
+  mutate(version = recode(version, pnas = "human", gpt = "ai"),
+         version = factor(version, levels = c("human", "ai")))
 ```
 
 ```{r}
-# keep the IDs of the people who finished between 5 and 60 minutes
+#| label: ratings
+study2_measures <- c("clear", "complex", "understand",          # manipulation checks
+                     "intelligent", "credible", "trustworthy",  # author perceptions
+                     "human", "ai")                              # author identity
+
+ratings <- complete_data %>%
+  filter(measure %in% study2_measures) %>%
+  mutate(response = as.numeric(response),
+         stimulus_id = factor(stimulus_id)) %>%
+  select(subject_id, stimulus_id, version, measure, response)
+
+# the confirmatory outcome
+trust <- ratings %>%
+  filter(measure == "trustworthy") %>%
+  select(-measure)
+
+head(trust)
+```
+
+#### Sanity checks
+`assert_that()` means that something should be true if the data were properly wrangled and cleaned. false means that specific check failed and the code is wrong.
+
+```{r}
+#| label: sanity-checks
+# 1. one file per participant, and no participant appears twice
+assert_that(n_distinct(all_data$subject_id) == length(files))
+
+# 2. everyone went through the same 99 screens
+assert_that(all(count(all_data, subject_id)$n == 99))
+
+# 3. every file is a completed study (reached the debrief screen)
+assert_that(setequal(unique(all_data$subject_id), finished_ids))
+
+# 4. each participant rated exactly 5 summaries, on 5 different papers
+assert_that(nrow(trust) == 5 * n_distinct(trust$subject_id))
+assert_that(all(count(distinct(trust, subject_id, stimulus_id), subject_id)$n == 5))
+
+# 5. there are 5 papers in total
+assert_that(n_distinct(trust$stimulus_id) == 5)
+
+# 6. balanced assignment: everyone saw 2 or 3 AI summaries
+ai_per_person <- trust %>%
+  group_by(subject_id) %>%
+  summarise(n_ai = sum(version == "ai"))
+assert_that(all(ai_per_person$n_ai %in% c(2, 3)))
+
+# 7. exclusions only remove people, and nobody who failed a rule is left
+assert_that(n_distinct(trust_robust$subject_id) <= n_distinct(trust$subject_id))
+assert_that(all(trust_robust$subject_id %in% passed_ids))
+assert_that(all(trust_robust$subject_id %in% reading_ok_ids))
+assert_that(!any(trust_robust$subject_id %in% flagged_ids))
+assert_that(all(trust_robust$subject_id %in% time_ok_ids))
+```
+Every paper was rated in both versions. Versions were assigned at random, so the counts are not exactly equal.
+
+```{r}
+#| label: ratings-per-paper
+trust %>%
+  count(stimulus_id, version) %>%
+  pivot_wider(names_from = version, values_from = n)
+```
+
+## Confirmatory test and robustness check
+
+```{r}
+#| label: descriptives
+# raw means for each version and the sample size
+trust %>%
+  group_by(version) %>%
+  summarise(mean_rating = mean(response), sd_rating = sd(response), n_ratings = n())
+
+c(participants = n_distinct(trust$subject_id), ratings = nrow(trust))
+```
+
+The model has a random intercept for participant (`1 | subject_id`) and for stimulus (`1 | stimulus_id`) because each person rated many summaries and each *summary* was rated by many people. As I pre-registered, if the stimulus variance is estimated at zero (a singular fit), the model with stimulus as a fixed effect is used instead.
+
+```{r}
+#| label: confirmatory-model
+trust_model <- lmer(response ~ version + (1 | subject_id) + (1 | stimulus_id),
+                    data = trust)
+summary(trust_model)
+
+# singular fit rule: TRUE means the stimulus variance was estimated at (or near) zero.
+isSingular(trust_model)
+trust_model_fixed <- lmer(response ~ version + stimulus_id + (1 | subject_id),
+                          data = trust)
+summary(trust_model_fixed)
+
+confirmatory_model <- if (isSingular(trust_model)) trust_model_fixed else trust_model
+
+# B (AI minus human, in points on the 1-7 scale), SE, Satterthwaite df, t, p
+coef(summary(confirmatory_model))["versionai", ]
+
+# 95% CI for B (profile likelihood, the confint() default for lmer)
+ci_95 <- confint(confirmatory_model, parm = "versionai", level = .95)
+ci_95
+
+# estimated marginal means, random-effect variances, and marginal/conditional R^2
+emmeans(confirmatory_model, ~ version)
+VarCorr(confirmatory_model)
+r.squaredGLMM(confirmatory_model)
+```
+
+**Replication criterion.** The study replicates if $\hat\beta_1 > 0$ and *p* < .05. I also check whether the original estimate (0.28) falls inside the replication's 95% CI and, because the result could be non-significant, whether the 90% CI lies entirely below the safeguard effect of 0.23 points.
+
+```{r}
+#| label: replication-criterion
+b_hat <- fixef(confirmatory_model)["versionai"]
+p_val <- coef(summary(confirmatory_model))["versionai", "Pr(>|t|)"]
+
+# did it replicate? (positive estimate AND p < .05)
+b_hat > 0 & p_val < .05
+
+# is the original estimate (0.28) inside the replication's 95% CI?
+original_b <- 0.28
+ci_95[1] <= original_b & original_b <= ci_95[2]
+
+# if the upper end of the 90% CI is below 0.23, an effect as large as the
+# safeguard effect is unlikely; otherwise the result is inconclusive about that size
+ci_90 <- confint(confirmatory_model, parm = "versionai", level = .90)
+ci_90
+ci_90[2] < 0.23
+```
+
+```{r}
+#| label: fig-side-by-side
+#| fig-cap: "Estimated marginal mean trustworthiness for each summary version, in the original Study 2 (Table 1 of Markowitz, 2024) and in this replication. Error bars are 95% CIs (original: mean ± 1.96 SE)."
+#| fig-width: 7
+#| fig-height: 4
+emm_rep <- as.data.frame(emmeans(confirmatory_model, ~ version))
+
+side_by_side <- bind_rows(
+  tibble(study = "Original (Markowitz, 2024)\nN = 274, 822 ratings",
+         version = c("human", "ai"), emmean = c(4.42, 4.70), SE = c(0.06, 0.06)),
+  tibble(study = paste0("Replication\nN = ", n_distinct(trust$subject_id),
+                        ", ", nrow(trust), " ratings"),
+         version = as.character(emm_rep$version), emmean = emm_rep$emmean, SE = emm_rep$SE)
+) %>%
+  mutate(version = factor(version, levels = c("human", "ai")),
+         study = fct_inorder(study))
+
+ggplot(side_by_side, aes(x = version, y = emmean, color = version)) +
+  geom_errorbar(aes(ymin = emmean - 1.96 * SE, ymax = emmean + 1.96 * SE), width = .15) +
+  geom_point(size = 3) +
+  facet_wrap(~ study) +
+  scale_color_manual(values = c(human = "#0072B2", ai = "#E69F00")) +
+  scale_x_discrete(labels = c(human = "Human-written", ai = "AI-generated")) +
+  coord_cartesian(ylim = c(3.5, 5.5)) +
+  labs(x = "Summary version", y = "Trustworthiness (1-7)") +
+  theme_minimal(base_size = 13) +
+  theme(legend.position = "none")
+```
+
+```{r}
+#| label: fig-trust
+#| fig-cap: "Every trustworthiness rating in the replication, by summary version (jittered so overlapping ratings are visible), with boxplots."
+#| fig-width: 6
+#| fig-height: 4
+set.seed(201)  # so that the jitter looks the same every time
+trust %>%
+  ggplot(aes(x = version, y = response)) +
+  geom_jitter(aes(color = version), width = .15, height = .15, alpha = .45, size = 2) +
+  geom_boxplot(aes(fill = version), alpha = .3, outlier.shape = NA) +  # drawn on top so the box stays visible
+  scale_fill_manual(values = c(human = "#0072B2", ai = "#E69F00")) +
+  scale_color_manual(values = c(human = "#0072B2", ai = "#E69F00")) +
+  scale_x_discrete(labels = c(human = "Human-written", ai = "AI-generated")) +
+  scale_y_continuous(breaks = 1:7) +
+  labs(x = "Summary version", y = "Trustworthiness rating (1-7)") +
+  theme_minimal(base_size = 13) +
+  theme(legend.position = "none")
+```
+
+## Robustness check with the same model, now just on the restricted sample
+
+### Exclusion rules (robustness check only)
+
+```{r}
+#| label: exclusions
+# (a) passed the attention check (selected 1, "Strongly disagree")
+passed_ids <- complete_data %>%
+  filter(measure == "attention_check", response == "1") %>%
+  pull(subject_id)
+
+# (b) spent 10 s or more on at least 3 of the 5 reading screens
+reading_ok_ids <- complete_data %>%
+  filter(measure == "read") %>%
+  mutate(rt = as.numeric(rt)) %>%
+  group_by(subject_id) %>%
+  summarise(n_fast = sum(rt < 10000)) %>%
+  filter(n_fast < 3) %>%
+  pull(subject_id)
+
+# (c) signs of AI on any open-ended answer: the hidden word "periwinkle",
+#     any pasted text, or fewer keystrokes than half the characters in the answer
+flagged_ids <- complete_data %>%
+  filter(measure %in% c("ai_example_coursework", "ai_disasters", "ai_elaborate")) %>%
+  filter(as.logical(honeypot_triggered) %in% TRUE |
+           as.numeric(paste_count) > 0 |
+           as.numeric(keystrokes) < as.numeric(response_length) / 2) %>%
+  pull(subject_id) %>%
+  unique()  # one person can be flagged on more than one question
+
+# (d) finished in 5 to 60 minutes. time_elapsed on the debrief row is the total time in ms
+times <- complete_data %>%
+  filter(measure == "debrief") %>%
+  mutate(minutes = as.numeric(time_elapsed) / 60000) %>%
+  select(subject_id, minutes)
 
 time_ok_ids <- times %>%
   filter(minutes >= 5, minutes <= 60) %>%
   pull(subject_id)
 
-time_ok_ids
+# restricted sample for the robustness check
+trust_robust <- trust %>%
+  filter(subject_id %in% passed_ids,
+         subject_id %in% reading_ok_ids,
+         !(subject_id %in% flagged_ids),  # ! means "not"
+         subject_id %in% time_ok_ids)
 
-length(time_ok_ids)
+# how many complete participants fail each rule (some fail more than one)
+complete_ids <- unique(trust$subject_id)
+tibble(rule = c("(a) Failed attention check",
+                "(b) Under 10 s on 3+ of 5 reading screens",
+                "(c) Signs of AI on open-ended answers",
+                "(d) Under 5 or over 60 minutes"),
+       n_excluded = c(sum(!(complete_ids %in% passed_ids)),
+                      sum(!(complete_ids %in% reading_ok_ids)),
+                      sum(complete_ids %in% flagged_ids),
+                      sum(!(complete_ids %in% time_ok_ids))))
+
+c(complete = n_distinct(trust$subject_id),
+  robust = n_distinct(trust_robust$subject_id),
+  excluded = n_distinct(trust$subject_id) - n_distinct(trust_robust$subject_id))
 ```
 
-## Keep only participants who passed all three checks
-
 ```{r}
-clean_data <- all_data %>%
-  filter(subject_id %in% passed_ids) %>% # `%in%` asks "is this ID in that list?"
-  filter(!(subject_id %in% flagged_ids)) %>% # `!` means "not"
-  filter(subject_id %in% time_ok_ids)
+#| label: robustness
+trust_robust %>%
+  group_by(version) %>%
+  summarise(mean_rating = mean(response), sd_rating = sd(response), n_ratings = n())
 
-n_distinct(all_data$subject_id)    # participants before exclusions
-n_distinct(clean_data$subject_id)  # participants after exclusions
+c(participants = n_distinct(trust_robust$subject_id), ratings = nrow(trust_robust))
+
+trust_robust_model <- lmer(response ~ version + (1 | subject_id) + (1 | stimulus_id),
+                           data = trust_robust)
+isSingular(trust_robust_model)
+trust_robust_model_fixed <- lmer(response ~ version + stimulus_id + (1 | subject_id),
+                                 data = trust_robust)
+
+# same singular fit rule as the confirmatory model
+robust_model <- if (isSingular(trust_robust_model)) trust_robust_model_fixed else trust_robust_model
+coef(summary(robust_model))["versionai", ]
+confint(robust_model, parm = "versionai", level = .95)
 ```
 
+## Extra sanity-check graphs
 
-## Sanity check: look at the cleaned data
+### How long participants took to finish the study
 
-```{r}
-glimpse(clean_data)
-```
-
-```{r}
-head(clean_data)
-```
-
-## Keep only the trustworthiness ratings
-
-The `response` column also holds consent, demographic, and survey answers, so
-R reads it as text. Once I keep only the trustworthiness ratings, I turn
-`response` back into numbers with `as.numeric()`.
-
-I also make `version` a factor with `"pnas"` first, so the model compares GPT *to* PNAS (the same direction as the original paper).
+This uses every participant who finished, so I can see who the 5- and 60-minute cutoffs remove (dashed lines). The x-axis is cut at 120 minutes because a few people left the study open for many hours.
 
 ```{r}
-trust <- clean_data %>%
-  filter(measure == "trustworthy") %>%
-  mutate(response = as.numeric(response)) %>%
-  mutate(version = factor(version, levels = c("pnas", "gpt"))) %>%
-  select(subject_id, stimulus_id, version, response)
-
-trust
-```
-
-## Sanity checks with `assert_that()`
-
-Each `assert_that()` states something that SHOULD be true if the data were
-recorded and cleaned correctly. If any one is false, rendering stops with an
-error, so I find out right away instead of getting a wrong answer later.
-
-```{r}
-# 1. One file per participant, and no participant appears twice
-assert_that(n_distinct(all_data$subject_id) == length(files))
-
-# 2. Everyone who finished went through the same 99 screens/questions
-assert_that(all(count(all_data, subject_id)$n == 99))
-
-# 3. Exclusions can only remove people, never add them
-assert_that(n_distinct(clean_data$subject_id) <= n_distinct(all_data$subject_id))
-
-# 4. Nobody who failed a check is still in the clean data
-assert_that(all(clean_data$subject_id %in% passed_ids))
-assert_that(!any(clean_data$subject_id %in% flagged_ids))
-assert_that(all(clean_data$subject_id %in% time_ok_ids))
-
-# 5. Each participant rated exactly 5 summaries...
-assert_that(nrow(trust) == 5 * n_distinct(trust$subject_id))
-
-# 6. ...on 5 different topics (nobody saw both versions of the same topic)
-topics_per_person <- trust %>%
-  distinct(subject_id, stimulus_id) %>%
-  count(subject_id)
-assert_that(all(topics_per_person$n == 5))
-
-# 7. There are 5 topics in total
-assert_that(n_distinct(trust$stimulus_id) == 5)
-
-# 8. Every rating is a whole number from 1 to 7, with nothing missing
-assert_that(!any(is.na(trust$response)))
-assert_that(all(trust$response %in% 1:7))
-
-# 9. Version is only "pnas" or "gpt", in that order
-assert_that(!any(is.na(trust$version)))
-assert_that(identical(levels(trust$version), c("pnas", "gpt")))
-```
-
-## One row per participant
-
-```{r}
-# pivot wider
-trust_wide <- trust %>%
-  group_by(subject_id, version) %>%
-  summarise(mean_rating = mean(response), .groups = "drop") %>%  # one average per person per version
-  pivot_wider(names_from = version,       # the version names become column names
-              values_from = mean_rating)  # and the averages fill them in
-
-trust_wide
-```
-
-## Sanity check graphs
-
-### How long did people take?
-
-This uses every participant (before exclusions), so I can see who the 5- and
-60-minute cutoffs remove. The dashed lines are the cutoffs.
-
-```{r}
-times %>% ggplot(aes(x = minutes)) +
-  geom_histogram(color = "black", fill = "grey80", binwidth = 15) +
+#| label: time-histogram
+times %>%
+  ggplot(aes(x = minutes)) +
+  geom_histogram(color = "black", fill = "grey80", binwidth = 2.5) +
   geom_vline(xintercept = c(5, 60), linetype = "dashed", color = "blue", linewidth = .8) +
+  coord_cartesian(xlim = c(0, 120)) +
   labs(title = "How long participants took to finish the study",
-       x = "Minutes to finish",
-       y = "Number of participants") +
+       x = "Minutes to finish", y = "Number of participants") +
   theme_minimal(base_size = 14)
 ```
 
-```{r}
-mean(times$minutes)
-```
+### Distribution of trustworthiness ratings
 
 ```{r}
-sd(times$minutes)
-```
-
-### How were the trustworthiness ratings spread out?
-
-Ratings can only be whole numbers from 1 to 7, so each bar is one point on the scale.
-
-```{r}
-trust %>% ggplot(aes(x = response)) +
+#| label: rating-histogram
+trust %>%
+  ggplot(aes(x = response)) +
   geom_histogram(color = "black", fill = "grey80", binwidth = 1) +
   scale_x_continuous(breaks = 1:7) +
   labs(title = "Distribution of all trustworthiness ratings",
-       x = "Trustworthiness rating (1 = not at all, 7 = very)",
-       y = "Number of ratings") +
+       x = "Trustworthiness rating (1 = not at all, 7 = extremely)", y = "Number of ratings") +
   theme_minimal(base_size = 14)
 ```
 
-### Did each topic get rated in both versions?
+### Each participant's average for each version
 
-Versions were assigned at random, so the counts per topic will not be exactly
-even, but every topic should have some GPT and some PNAS ratings.
-
-```{r}
-trust %>% ggplot(aes(x = stimulus_id, fill = version)) +
-  geom_bar(position = "dodge", color = "black") +
-  # blue = PNAS, orange = GPT (Okabe-Ito colors, readable with color blindness)
-  scale_fill_manual(values = c(pnas = "#0072B2", gpt = "#E69F00"),
-                    labels = c(pnas = "PNAS\n(human-written)", gpt = "GPT\n(AI-written)")) +
-  labs(title = "Number of ratings for each topic and version",
-       x = "Topic (stimulus ID)",
-       y = "Number of ratings",
-       fill = "Summary version") +
-  theme_minimal(base_size = 14)
-```
-
-# Key visualization
-
-### Version 1
+Each line is one participant's average human and AI rating.
 
 ```{r}
-# each participant's average rating for each version (one row per person per version)
+#| label: person-means
 person_means <- trust %>%
   group_by(subject_id, version) %>%
   summarise(mean_rating = mean(response), .groups = "drop")
-```
 
-```{r}
-person_means %>% ggplot(aes(x = version, y = mean_rating)) +
+person_means %>%
+  ggplot(aes(x = version, y = mean_rating)) +
   geom_boxplot(aes(fill = version), alpha = .4, outlier.shape = NA, width = .4) +
-  geom_line(aes(group = subject_id), color = "grey60") +
-  geom_point(aes(color = version), alpha = .4, size = 3) +
-  # blue = PNAS, orange = GPT (Okabe-Ito colors, readable with color blindness)
-  scale_fill_manual(values = c(pnas = "#0072B2", gpt = "#E69F00")) +
-  scale_color_manual(values = c(pnas = "#0072B2", gpt = "#E69F00")) +
-  scale_x_discrete(labels = c(pnas = "PNAS\n(human-written)", gpt = "GPT\n(AI-written)")) +
+  geom_line(aes(group = subject_id), color = "grey60", alpha = .5) +
+  geom_point(aes(color = version), alpha = .4, size = 2) +
+  scale_fill_manual(values = c(human = "#0072B2", ai = "#E69F00")) +
+  scale_color_manual(values = c(human = "#0072B2", ai = "#E69F00")) +
+  scale_x_discrete(labels = c(human = "Human-written", ai = "AI-generated")) +
   scale_y_continuous(limits = c(1, 7), breaks = 1:7) +
-  labs(title = "Trustworthiness ratings",
-       x = "Summary version",
+  labs(title = "Trustworthiness ratings", x = "Summary version",
        y = "Average trustworthiness rating (1-7)") +
   theme_minimal(base_size = 14) +
   theme(legend.position = "none")
 ```
 
-### Version 2
+A simple paired comparison of each person's two averages points the same way as the mixed model. This is descriptive only. The confirmatory test is the mixed model above.
 
 ```{r}
-trust %>% ggplot(aes(x = version, y = response)) +
-  geom_boxplot(aes(fill = version), alpha = .3, outlier.shape = NA) +  # hide boxplot outliers; the dots already show them
-  geom_jitter(aes(color = version), width = .15, height = .1, alpha = .5, size = 3) +
-  # blue = PNAS, orange = GPT (Okabe-Ito colors, readable with color blindness)
-  scale_fill_manual(values = c(pnas = "#0072B2", gpt = "#E69F00")) +
-  scale_color_manual(values = c(pnas = "#0072B2", gpt = "#E69F00")) +
-  scale_x_discrete(labels = c(pnas = "PNAS\n(human-written)", gpt = "GPT\n(AI-written)")) +
-  scale_y_continuous(breaks = 1:7) +
-  labs(title = "Trustworthiness ratings",
-       x = "Summary version",
-       y = "Trustworthiness rating (1-7)") +
-  theme_minimal(base_size = 14) +
-  theme(legend.position = "none")  # the x-axis already names the versions
+#| label: paired-t
+trust_wide <- person_means %>%
+  pivot_wider(names_from = version, values_from = mean_rating) %>%
+  mutate(diff = ai - human)  # positive = trusted the AI-summary scientist more
+
+summary(trust_wide$diff)
+t.test(trust_wide$ai, trust_wide$human, paired = TRUE)
 ```
-
-## Exploratory: one row per participant
-
-These use `trust_wide`. They are only descriptive. The confirmatory test is the
-mixed model below, which uses the long `trust` data.
-
-```{r}
-# each person's GPT-minus-PNAS difference (positive = trusted GPT more)
-trust_wide <- trust_wide %>%
-  mutate(diff = gpt - pnas)
-
-trust_wide
-
-# descriptive stats (min, median, mean, sd, n...)
-# `mosaic::` uses favstats() without loading all of mosaic,
-# which would replace dplyr's count()
-mosaic::favstats(trust_wide$gpt)
-mosaic::favstats(trust_wide$pnas)
-mosaic::favstats(trust_wide$diff)
-```
-
-```{r}
-trust_wide %>% ggplot(aes(x = diff)) +
-  geom_histogram(color = "black", fill = "grey80", binwidth = .5) +
-  geom_vline(xintercept = 0, linetype = "dashed") +
-  labs(title = "Each participant's GPT minus PNAS trustworthiness",
-       x = "GPT average minus PNAS average (right of 0 = trusted GPT more)",
-       y = "Number of participants") +
-  theme_minimal(base_size = 14)
-```
-
-```{r}
-# do people who trust PNAS scientists more also trust GPT scientists more?
-trust_wide %>% ggplot(aes(x = pnas, y = gpt)) +
-  geom_point(alpha = .5, size = 3) +
-  geom_smooth(method = "lm", formula = y ~ x) +
-  labs(title = "Participants' average PNAS vs. GPT trustworthiness",
-       x = "Average PNAS rating (1-7)",
-       y = "Average GPT rating (1-7)") +
-  theme_minimal(base_size = 14)
-```
-
-```{r}
-# simple paired comparison (exploratory only)
-t.test(trust_wide$gpt, trust_wide$pnas, paired = TRUE)
-```
-
-
-## Confirmatory test
-
-```{r}
-# Each participant rated several summaries, and each summary was rated by
-# several participants, so the ratings are not independent. Like the original
-# paper, I use a linear mixed model with a random intercept for participant
-# (`1 | subject_id`) and for stimulus (`1 | stimulus_id`).
-
-trust_model <- lmer(response ~ version + (1 | subject_id) + (1 | stimulus_id),
-                    data = trust)
-
-summary(trust_model)
-
-# estimate is B --> unstandardized coefficient.
-# interpretation: how much higher or lower on the 1-7 scale GPT summaries were rated than PNAS summaries
-# original study B for GPT = 4.70, while PNAS was 4.42, *t* = 4.62, *p* < .001
-```
-
-## Robustness check: the same test with every participant
-
-```{r}
-# The original study did not exclude anyone, so I also run the exact same
-# test on `all_data` (before any exclusions). If both tests point the same
-# way, my exclusions did not change the conclusion.
-
-trust_all <- all_data %>%
-  filter(measure == "trustworthy") %>%
-  mutate(response = as.numeric(response)) %>%
-  mutate(version = factor(version, levels = c("pnas", "gpt"))) %>%
-  select(subject_id, stimulus_id, version, response)
-
-trust_all %>%
-  group_by(version) %>%
-  summarise(mean_rating = mean(response),
-            sd_rating = sd(response),
-            n_ratings = n())
-```
-
-```{r}
-trust_all_model <- lmer(response ~ version + (1 | subject_id) + (1 | stimulus_id),
-                        data = trust_all)
-
-summary(trust_all_model)
-```
-
-
